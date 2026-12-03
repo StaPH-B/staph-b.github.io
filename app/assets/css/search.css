@@ -1,0 +1,187 @@
+/* ==========================================================================
+   Search Component
+   ========================================================================== */
+
+.search-container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.search-form {
+  width: 100%;
+}
+
+.search-wrapper {
+  display: flex;
+  position: relative;
+  background-color: var(--color-bg-primary);
+  border: 1px solid var(--color-border-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  transition: all var(--transition-normal);
+}
+
+.search-wrapper:focus-within {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+.search-input {
+  flex: 1;
+  min-width: 0;
+  padding: 1rem 1.25rem;
+  background-color: transparent;
+  border: none;
+  color: var(--color-text-primary);
+  font-size: 1.0625rem;
+  outline: none;
+}
+
+.search-input::placeholder {
+  color: var(--color-text-secondary);
+}
+
+.search-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem 2rem;
+  background-color: var(--color-primary);
+  color: white;
+  border: none;
+  border-radius: 0 var(--radius-lg) var(--radius-lg) 0;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.search-button:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.search-button:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.3);
+}
+
+.icon-search {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex-shrink: 0;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* ==========================================================================
+   Toggle Group (segmented control)
+   Used for the Nexus category switch and the container registry switch
+   ========================================================================== */
+
+.toggle-group {
+  display: inline-flex;
+  gap: 0.25rem;
+  padding: 0.25rem;
+  background-color: var(--color-bg-secondary);
+  border: 1px solid var(--color-border-primary);
+  border-radius: var(--radius-full);
+}
+
+.toggle-button {
+  padding: 0.625rem 1.25rem;
+  background: transparent;
+  color: var(--color-text-secondary);
+  border: none;
+  border-radius: var(--radius-full);
+  font-weight: 500;
+  font-size: 1rem;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.toggle-button:hover {
+  color: var(--color-text-primary);
+}
+
+.toggle-button.is-active {
+  background-color: var(--color-primary);
+  color: var(--color-text-inverse);
+  box-shadow: var(--shadow-sm);
+}
+
+.toggle-button:focus-visible {
+  outline: 2px solid var(--color-input-focus);
+  outline-offset: 2px;
+}
+
+.toggle-group.is-small .toggle-button {
+  padding: 0.375rem 0.875rem;
+  font-size: 0.875rem;
+}
+
+.search-toggle {
+  display: flex;
+  width: fit-content;
+  margin: 0 auto var(--space-sm);
+}
+
+.search-hint {
+  margin: 0.75rem 0 0;
+  text-align: center;
+  color: var(--color-text-secondary);
+  font-size: 0.9375rem;
+}
+
+/* ==========================================================================
+   Responsive Styles
+   ========================================================================== */
+
+@media (max-width: 768px) {
+  .search-container {
+    padding: 1.5rem 1rem;
+  }
+
+  .search-input {
+    padding: 0.875rem 1rem;
+    font-size: 1rem;
+  }
+
+  .search-button {
+    padding: 0.875rem 1.25rem;
+    justify-content: center;
+  }
+
+  .search-button span {
+    display: none;
+  }
+
+  .icon-search {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .toggle-group.search-toggle {
+    display: flex;
+  }
+
+  .search-toggle .toggle-button {
+    flex: 1;
+    padding: 0.625rem 0.5rem;
+    font-size: 0.875rem;
+  }
+}
