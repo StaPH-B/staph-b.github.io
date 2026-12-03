@@ -2860,11 +2860,12 @@
       "description": "Plasmid Copy Number Estimator",
       "website": "https://github.com/riccabolla/PCNE",
       "license": "MIT",
-      "latest": "3.3.1",
+      "latest": "3.3.2",
       "versions": [
+        "3.3.2",
         "3.3.1"
       ],
-      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/pcne/3.3.1"
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/pcne/3.3.2"
     },
     {
       "name": "phyml",

@@ -16,3 +16,4 @@ Basset,https://github.com/MDHHS-Bioinformatics/basset,Nextflow pipeline for spec
 TBVarPipe,https://github.com/amd-ph-core/tbvarpipe,Nextflow pipeline for Mycobacterium tuberculosis WGS variant calling and lineage analysis,Nextflow,Centers for Disease Control and Prevention,
 Short Read Sequence Typing,https://github.com/amd-ph-core/srst2,Short Read Sequence Typer v2 (SRST2) — Python 3 port and maintenance fork of katholt/srst2 v0.2.0,Python,Centers for Disease Control and Prevention,
 Bactopia,https://github.com/bactopia/bactopia,A flexible pipeline for complete analysis of bacterial genomes,Nextflow,Bactopia,"bacterial-genomes, bioconda, conda, fastqs, nextflow"
+SPNTypeID,https://github.com/wslh-bio/SPNtypeID,SPNtypeID is a Nextflow pipeline used for genome assembly and serotyping of Streptococcus pneumoniae.,Python,Wisconsin State Laboratory of Hygiene,
