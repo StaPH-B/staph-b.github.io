@@ -13,6 +13,6 @@
     "@nuxtjs/tailwindcss": "^6.14.0",
     "better-sqlite3": "^12.6.2",
     "nuxt": "^4.2.2",
-    "zod": "^4.3.5"
+    "zod": "^4.6.6"
   }
 }
