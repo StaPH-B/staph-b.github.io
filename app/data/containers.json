@@ -1,0 +1,4311 @@
+{
+  "source": "https://github.com/StaPH-B/docker-builds",
+  "count": 266,
+  "containers": [
+    {
+      "name": "abricate",
+      "software": "Abricate",
+      "description": "Mass screening of contigs for AMR or virulence genes",
+      "website": "https://github.com/tseemann/abricate",
+      "license": "https://github.com/tseemann/abricate/blob/master/LICENSE",
+      "latest": "1.4.0",
+      "versions": [
+        "1.4.0",
+        "1.2.0",
+        "1.0.1-vibrio-cholera",
+        "1.0.1-insaflu-220727",
+        "1.0.1-Abaum-plasmid",
+        "1.0.0",
+        "0.9.8",
+        "0.8.13s",
+        "0.8.13-db",
+        "0.8.13",
+        "0.8.7"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/abricate/1.4.0"
+    },
+    {
+      "name": "aci",
+      "software": "ACI",
+      "description": "Visualize Amplicon Coverage/Depth",
+      "website": "https://github.com/erinyoung/ACI",
+      "license": "https://github.com/erinyoung/ACI?tab=MIT-1-ov-file#readme",
+      "latest": "1.45.251125",
+      "versions": [
+        "1.45.251125",
+        "1.15.250702",
+        "1.4.20240116"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/aci/1.45.251125"
+    },
+    {
+      "name": "aniclustermap",
+      "software": "ANIclustermap",
+      "description": "ANIclustermap draws ANI(Average Nucleotide Identity) clustermap between all-vs-all microbial genomes.",
+      "website": "https://github.com/moshi4/ANIclustermap",
+      "license": "https://github.com/moshi4/ANIclustermap/blob/main/LICENSE",
+      "latest": "2.0.1",
+      "versions": [
+        "2.0.1",
+        "1.4.0",
+        "1.3.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/aniclustermap/2.0.1"
+    },
+    {
+      "name": "any2fasta",
+      "software": "any2fasta",
+      "description": "Turns files into fastas.",
+      "website": "https://github.com/tseemann/any2fasta",
+      "license": "https://github.com/tseemann/any2fasta/blob/master/LICENSE",
+      "latest": "0.8.1",
+      "versions": [
+        "0.8.1",
+        "0.4.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/any2fasta/0.8.1"
+    },
+    {
+      "name": "arborview",
+      "software": "ArborView",
+      "description": "Visualize phylogenetic trees with associated sample metadata",
+      "website": "https://github.com/phac-nml/ArborView",
+      "license": "https://github.com/phac-nml/ArborView/tree/main?tab=readme-ov-file#legal-and-compliance-information",
+      "latest": "0.1.3",
+      "versions": [
+        "0.1.3",
+        "0.1.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/arborview/0.1.3"
+    },
+    {
+      "name": "ariba",
+      "software": "ARIBA",
+      "description": "ARIBA: Antimicrobial Resistance Identification By Assembly",
+      "website": "https://github.com/sanger-pathogens/ariba",
+      "license": "https://github.com/sanger-pathogens/ariba/blob/master/LICENSE",
+      "latest": "2.14.7",
+      "versions": [
+        "2.14.7",
+        "2.14.6",
+        "2.14.4"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/ariba/2.14.7"
+    },
+    {
+      "name": "art",
+      "software": "ART",
+      "description": "ART is a set of simulation tools to generate synthetic next-generation sequencing reads.",
+      "website": "https://www.niehs.nih.gov/research/resources/software/biostatistics/art",
+      "license": "https://www.niehs.nih.gov/research/resources/software/biostatistics/art",
+      "latest": "2.5.8",
+      "versions": [
+        "2.5.8"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/art/2.5.8"
+    },
+    {
+      "name": "artic",
+      "software": "artic",
+      "description": "A bioinformatics pipeline for working with virus sequencing data sequenced with nanopore",
+      "website": "https://github.com/artic-network/fieldbioinformatics",
+      "license": "https://github.com/artic-network/fieldbioinformatics/blob/master/LICENSE",
+      "latest": "1.11.2",
+      "versions": [
+        "1.11.2",
+        "1.11.1",
+        "1.10.1",
+        "1.10.0",
+        "1.9.0",
+        "1.8.5",
+        "1.8.4",
+        "1.8.0",
+        "1.7.5",
+        "1.7.3",
+        "1.6.2",
+        "1.2.4-1.12.0",
+        "1.2.4-1.11.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/artic/1.11.2"
+    },
+    {
+      "name": "artic-ncov2019",
+      "software": "ARTIC-nCov19",
+      "description": "A bioinformatics pipeline for working with virus sequencing data sequenced with nanopore",
+      "website": "https://github.com/artic-network/fieldbioinformatics",
+      "license": "https://github.com/artic-network/fieldbioinformatics/blob/master/LICENSE",
+      "latest": "1.3.0",
+      "versions": [
+        "1.3.0-medaka-1.4.3",
+        "1.3.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/artic-ncov2019/1.3.0"
+    },
+    {
+      "name": "artic-ncov2019-epi2me",
+      "software": "epi2me-labs/wf-artic",
+      "description": "Conda environment for epi2me-labs/wf-artic",
+      "website": "https://github.com/epi2me-labs/wf-artic/",
+      "license": "MPL 2.0",
+      "latest": "0.3.10",
+      "versions": [
+        "0.3.10"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/artic-ncov2019-epi2me/0.3.10"
+    },
+    {
+      "name": "artic-ncov2019-medaka",
+      "software": "ARTIC-nCov19",
+      "description": "Conda environment for ARTIC network nCov19 bioinformatic SOP",
+      "website": "https://artic.network/ncov-2019/ncov2019-bioinformatics-sop.html",
+      "license": "",
+      "latest": "1.1.0",
+      "versions": [
+        "1.1.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/artic-ncov2019-medaka/1.1.0"
+    },
+    {
+      "name": "artic-ncov2019-nanopolish",
+      "software": "ARTIC-nCov19",
+      "description": "Conda environment for ARTIC network nCov19 bioinformatic SOP",
+      "website": "https://artic.network/ncov-2019/ncov2019-bioinformatics-sop.html",
+      "license": "",
+      "latest": "1.1.0",
+      "versions": [
+        "1.1.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/artic-ncov2019-nanopolish/1.1.0"
+    },
+    {
+      "name": "artic-tools",
+      "software": "artic-tools",
+      "description": "A set of tools for working with the ARTIC pipeline.",
+      "website": "https://github.com/will-rowe/artic-tools",
+      "license": "https://github.com/will-rowe/artic-tools/blob/master/LICENSE",
+      "latest": "0.3.1",
+      "versions": [
+        "0.3.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/artic-tools/0.3.1"
+    },
+    {
+      "name": "assembly_snptyper",
+      "software": "assembly_snptyper",
+      "description": "Type assembly based on a VCF using minimap2 + samtools",
+      "website": "https://github.com/boasvdp/assembly_snptyper",
+      "license": "https://github.com/boasvdp/assembly_snptyper/blob/main/LICENSE",
+      "latest": "0.1.1",
+      "versions": [
+        "0.1.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/assembly_snptyper/0.1.1"
+    },
+    {
+      "name": "augur",
+      "software": "augur",
+      "description": "Augur is the bioinformatics toolkit we use to track evolution from sequence and serological data.The output of augur is a series of JSONs that can be used to visualize your results using Auspice.",
+      "website": "https://github.com/nextstrain/augur",
+      "license": "https://github.com/nextstrain/augur/blob/master/LICENSE.txt",
+      "latest": "34.2.1",
+      "versions": [
+        "34.2.1",
+        "34.1.3",
+        "33.4.1",
+        "33.2.0",
+        "33.1.0",
+        "33.0.1",
+        "33.0.0",
+        "32.1.0",
+        "32.0.0",
+        "31.5.0",
+        "31.4.0",
+        "31.3.0",
+        "31.1.0",
+        "30.0.0",
+        "29.0.0",
+        "28.0.1",
+        "27.0.0",
+        "26.0.0",
+        "24.4.0",
+        "24.3.0",
+        "24.2.3",
+        "24.2.2",
+        "16.0.3",
+        "9.0.0",
+        "8.0.0",
+        "7.0.2",
+        "6.3.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/augur/34.2.1"
+    },
+    {
+      "name": "auspice",
+      "software": "auspice",
+      "description": "Web app for viewing genomic information.",
+      "website": "https://github.com/nextstrain/auspice",
+      "license": "https://github.com/nextstrain/auspice/blob/master/LICENSE.txt",
+      "latest": "2.73.0",
+      "versions": [
+        "2.73.0",
+        "2.68.0",
+        "2.12.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/auspice/2.73.0"
+    },
+    {
+      "name": "autocycler",
+      "software": "Autocycler",
+      "description": "generating consensus long-read assemblies for bacterial genomes",
+      "website": "https://github.com/rrwick/Autocycler",
+      "license": "https://github.com/rrwick/Autocycler/blob/main/LICENSE",
+      "latest": "0.8.0",
+      "versions": [
+        "0.8.0",
+        "0.7.0-tutorial",
+        "0.7.0",
+        "0.6.2-tutorial",
+        "0.6.2",
+        "0.6.1-tutorial",
+        "0.6.1",
+        "0.4.0-tutorial",
+        "0.4.0",
+        "0.2.1-tutorial",
+        "0.2.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/autocycler/0.8.0"
+    },
+    {
+      "name": "bakta",
+      "software": "Bakta",
+      "description": "rapid & standardized annotation of bacterial genomes, MAGs & plasmids",
+      "website": "https://github.com/oschwengers/bakta",
+      "license": "https://github.com/oschwengers/bakta/blob/main/LICENSE",
+      "latest": "1.12.2",
+      "versions": [
+        "1.12.2",
+        "1.12.1-6.0-light",
+        "1.12.1",
+        "1.12.0-6.0-light",
+        "1.12.0-2.1.24",
+        "1.12.0",
+        "1.11.4-6.0-light",
+        "1.11.4",
+        "1.11.3-6.0-light",
+        "1.11.3",
+        "1.11.0-6.0-light",
+        "1.11.0",
+        "1.10.4-5.1-light",
+        "1.10.4",
+        "1.10.3-5.1-light",
+        "1.10.3",
+        "1.9.4-5.1-light",
+        "1.9.4",
+        "1.9.3-5.1-light",
+        "1.9.3",
+        "1.9.2-5.1-light",
+        "1.9.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/bakta/1.12.2"
+    },
+    {
+      "name": "bamtools",
+      "software": "HiFiAdapterFilt",
+      "description": "A command-line toolkit for reading, writing, and manipulating BAM files",
+      "website": "https://github.com/pezmaster31/bamtools",
+      "license": "https://github.com/pezmaster31/bamtools/blob/master/LICENSE",
+      "latest": "2.5.3",
+      "versions": [
+        "2.5.3"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/bamtools/2.5.3"
+    },
+    {
+      "name": "bandage",
+      "software": "bandage",
+      "description": "Bandage is a program for visualising de novo assembly graphs.",
+      "website": "https://rrwick.github.io/Bandage/",
+      "license": "https://github.com/rrwick/Bandage/blob/main/COPYING",
+      "latest": "0.9.0",
+      "versions": [
+        "0.9.0",
+        "0.8.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/bandage/0.9.0"
+    },
+    {
+      "name": "bandage-ng",
+      "software": "Bandage-NG",
+      "description": "A GUI program that allows users to interact with the assembly graphs made by de novo assemblers such as SPAdes, MEGAHIT and others",
+      "website": "https://github.com/asl/BandageNG",
+      "license": "https://github.com/asl/BandageNG/blob/dev/COPYING",
+      "latest": "2026.11.1",
+      "versions": [
+        "2026.11.1",
+        "2026.10.1",
+        "2026.9.1",
+        "2026.6.1",
+        "2026.4.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/bandage-ng/2026.11.1"
+    },
+    {
+      "name": "bbtools",
+      "software": "BBTools",
+      "description": "A set of tools labeled as \\",
+      "website": "https://github.com/bbushnell/BBTools",
+      "license": "https://github.com/bbushnell/BBTools/blob/master/license.txt",
+      "latest": "40.05",
+      "versions": [
+        "40.05",
+        "40.02",
+        "40.01",
+        "39.91",
+        "39.84",
+        "39.83",
+        "39.81",
+        "39.77",
+        "39.75",
+        "39.68",
+        "39.60",
+        "39.49",
+        "39.38",
+        "39.34",
+        "39.33",
+        "39.26",
+        "39.25",
+        "39.23",
+        "39.16",
+        "39.13",
+        "39.10",
+        "39.06",
+        "39.01",
+        "39.00",
+        "38.99",
+        "38.98",
+        "38.97",
+        "38.96",
+        "38.95",
+        "38.94",
+        "38.86",
+        "38.76"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/bbtools/40.05"
+    },
+    {
+      "name": "bcftools",
+      "software": "bcftools",
+      "description": "Variant calling and manipulating files in the Variant Call Format (VCF) and its binary counterpart BCF",
+      "website": "https://github.com/samtools/bcftools",
+      "license": "https://github.com/samtools/bcftools/blob/develop/LICENSE",
+      "latest": "1.25",
+      "versions": [
+        "1.25",
+        "1.24",
+        "1.23.1",
+        "1.23",
+        "1.22",
+        "1.21",
+        "1.20.c",
+        "1.20",
+        "1.19",
+        "1.18",
+        "1.17",
+        "1.16",
+        "1.15",
+        "1.14",
+        "1.13",
+        "1.12",
+        "1.11",
+        "1.10.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/bcftools/1.25"
+    },
+    {
+      "name": "bedder-rs",
+      "software": "bedder-rs",
+      "description": "A rust-based command-line tool for genomic analysis serving as a successor to bedtools.",
+      "website": "https://github.com/quinlan-lab/bedder-rs",
+      "license": "https://github.com/quinlan-lab/bedder-rs/blob/main/LICENSE",
+      "latest": "0.2.1",
+      "versions": [
+        "0.2.1",
+        "0.2.0",
+        "0.1.14"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/bedder-rs/0.2.1"
+    },
+    {
+      "name": "bedtools",
+      "software": "bedtools",
+      "description": "bedtools - the swiss army knife for genome arithmetic",
+      "website": "https://github.com/arq5x/bedtools2",
+      "license": "https://github.com/arq5x/bedtools2/blob/master/LICENSE",
+      "latest": "2.31.1",
+      "versions": [
+        "2.31.1",
+        "2.31.0",
+        "2.30.0",
+        "2.29.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/bedtools/2.31.1"
+    },
+    {
+      "name": "berrywood-report-env",
+      "software": "berrywood-report-env",
+      "description": "An r environment and script for generating a berrywood report",
+      "website": "N/A",
+      "license": "",
+      "latest": "1.0",
+      "versions": [
+        "1.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/berrywood-report-env/1.0"
+    },
+    {
+      "name": "bindashtree",
+      "software": "bindashtree",
+      "description": "Binwise Densified MinHash and Rapid Neighbor-joining Tree Construction for microbial genomes.",
+      "website": "https://github.com/jianshu93/bindashtree",
+      "license": "",
+      "latest": "0.1.1",
+      "versions": [
+        "0.1.1",
+        "0.1.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/bindashtree/0.1.1"
+    },
+    {
+      "name": "blast",
+      "software": "blast+",
+      "description": "Finds matches in sequencing reads",
+      "website": "https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download",
+      "license": "https://www.ncbi.nlm.nih.gov/IEB/ToolBox/CPP_DOC/lxr/source/scripts/projects/blast/LICENSE",
+      "latest": "2.17.0",
+      "versions": [
+        "2.17.0",
+        "2.16.0",
+        "2.15.0",
+        "2.14.1",
+        "2.14.0",
+        "2.13.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/blast/2.17.0"
+    },
+    {
+      "name": "bowtie2",
+      "software": "Bowtie2",
+      "description": "Genome assembler using a reference and mapping",
+      "website": "https://github.com/BenLangmead/bowtie2",
+      "license": "",
+      "latest": "2.5.5",
+      "versions": [
+        "2.5.5",
+        "2.5.4",
+        "2.5.3",
+        "2.5.1",
+        "2.4.5",
+        "2.4.4"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/bowtie2/2.5.5"
+    },
+    {
+      "name": "bracken",
+      "software": "Bracken",
+      "description": "Bracken: estimating species abundance in metagenomics data",
+      "website": "https://github.com/jenniferlu717/Bracken",
+      "license": "https://github.com/jenniferlu717/Bracken/blob/master/LICENSE",
+      "latest": "3.1",
+      "versions": [
+        "3.1",
+        "2.9"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/bracken/3.1"
+    },
+    {
+      "name": "busco",
+      "software": "BUSCO",
+      "description": "Assessing genome assembly and annotation completeness with Benchmarking Universal Single-Copy Orthologs",
+      "website": "https://busco.ezlab.org/",
+      "license": "https://gitlab.com/ezlab/busco/-/raw/master/LICENSE",
+      "latest": "6.1.0",
+      "versions": [
+        "6.1.0",
+        "6.0.0-prok-bacteria_odb12_2024-11-14",
+        "6.0.0",
+        "5.8.2-prok-bacteria_odb12_2024-11-14",
+        "5.8.2",
+        "5.8.0-prok-bacteria_odb10_2024-01-08",
+        "5.8.0",
+        "5.7.1-prok-bacteria_odb10_2024-01-08",
+        "5.7.1",
+        "5.6.1-prok-bacteria_odb10_2024-01-08",
+        "5.6.1",
+        "5.4.7"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/busco/6.1.0"
+    },
+    {
+      "name": "bwa",
+      "software": "BWA",
+      "description": "Burrows-Wheeler Alignment Tool",
+      "website": "https://github.com/lh3/bwa",
+      "license": "https://github.com/lh3/bwa/blob/master/COPYING",
+      "latest": "0.7.19",
+      "versions": [
+        "0.7.19",
+        "0.7.18",
+        "0.7.17"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/bwa/0.7.19"
+    },
+    {
+      "name": "bygul",
+      "software": "Bygul",
+      "description": "Bygul: Amplicon & Metagenomics Read Simulator",
+      "website": "https://github.com/andersen-lab/Bygul",
+      "license": "https://github.com/andersen-lab/Bygul/blob/main/LICENSE",
+      "latest": "4.0.5",
+      "versions": [
+        "4.0.5"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/bygul/4.0.5"
+    },
+    {
+      "name": "canu",
+      "software": "Canu",
+      "description": "Long read assembly and polishing tools",
+      "website": "https://github.com/marbl/canu",
+      "license": "https://github.com/marbl/canu/blob/master/README.license.GPL",
+      "latest": "2.3",
+      "versions": [
+        "2.3",
+        "2.2",
+        "2.1.1",
+        "2.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/canu/2.3"
+    },
+    {
+      "name": "canu-racon",
+      "software": "Canu, Minimap2, Racon",
+      "description": "Long read assembly and polishing tools",
+      "website": "https://github.com/marbl/canu; https://github.com/lh3/minimap2; https://github.com/isovic/racon",
+      "license": "See program repositories",
+      "latest": "2.0",
+      "versions": [
+        "2.0",
+        "1.9i",
+        "1.9",
+        "1.7.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/canu-racon/2.0"
+    },
+    {
+      "name": "cat",
+      "software": "CAT",
+      "description": "CAT: a tool for taxonomic classification of contigs and metagenome-assembled genomes (MAGs).",
+      "website": "https://github.com/MGXlab/CAT_pack",
+      "license": "",
+      "latest": "6.0.1",
+      "versions": [
+        "6.0.1",
+        "5.3"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/cat/6.0.1"
+    },
+    {
+      "name": "cbird-util",
+      "software": "C-BIRD",
+      "description": "C-BIRD utility tool",
+      "website": "https://github.com/Kincekara/C-BIRD",
+      "license": "https://github.com/Kincekara/C-BIRD/blob/main/LICENSE",
+      "latest": "2.2",
+      "versions": [
+        "2.2",
+        "2.1",
+        "2.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/cbird-util/2.2"
+    },
+    {
+      "name": "cdc-spn",
+      "software": "cdc-spn",
+      "description": "Scripts and reference files to type streptococcus pneumoniae",
+      "website": "https://github.com/BenJamesMetcalf/Spn_Scripts_Reference",
+      "license": "https://github.com/BenJamesMetcalf/Spn_Scripts_Reference",
+      "latest": "2585414",
+      "versions": [
+        "2585414",
+        "0.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/cdc-spn/2585414"
+    },
+    {
+      "name": "centroid",
+      "software": "centroid",
+      "description": "a tool for determining the ideal reference genome given a set of fasta files",
+      "website": "https://github.com/stjacqrm/centroid",
+      "license": "https://github.com/stjacqrm/centroid",
+      "latest": "1.0.0",
+      "versions": [
+        "1.0.0",
+        "0.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/centroid/1.0.0"
+    },
+    {
+      "name": "cfsan-snp-pipeline",
+      "software": "cfsan_snp_pipeline",
+      "description": "A pipeline for the production of SNP matrices from sequence data used in the phylogenetic analysis of pathogenic organisms sequenced from samples of interest to food safety.",
+      "website": "https://github.com/CFSAN-Biostatistics/snp-pipeline",
+      "license": "https://github.com/CFSAN-Biostatistics/snp-pipeline/blob/master/LICENSE.txt",
+      "latest": "2.2.1",
+      "versions": [
+        "2.2.1",
+        "2.0.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/cfsan-snp-pipeline/2.2.1"
+    },
+    {
+      "name": "checkm",
+      "software": "CheckM",
+      "description": "CheckM provides a set of tools for assessing the quality of genomes recovered from isolates, single cells, or metagenomes.",
+      "website": "https://github.com/Ecogenomics/CheckM",
+      "license": "https://github.com/Ecogenomics/CheckM/blob/master/LICENSE",
+      "latest": "1.3.0",
+      "versions": [
+        "1.3.0",
+        "1.2.5",
+        "1.2.4",
+        "1.2.3",
+        "1.2.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/checkm/1.3.0"
+    },
+    {
+      "name": "checkm2",
+      "software": "CHECKM2",
+      "description": "Rapid assessment of genome bin quality using machine learning.",
+      "website": "https://github.com/chklovski/CheckM2",
+      "license": "https://github.com/chklovski/CheckM2/blob/main/LICENSE",
+      "latest": "1.1.0",
+      "versions": [
+        "1.1.0",
+        "1.0.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/checkm2/1.1.0"
+    },
+    {
+      "name": "checkv",
+      "software": "CheckV",
+      "description": "CheckV is a fully automated command-line pipeline for assessing the quality of single-contig viral genomes",
+      "website": "https://bitbucket.org/berkeleylab/checkv/",
+      "license": "https://bitbucket.org/berkeleylab/checkv/src/master/LICENSE.txt",
+      "latest": "1.0.3",
+      "versions": [
+        "1.0.3"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/checkv/1.0.3"
+    },
+    {
+      "name": "circlator",
+      "software": "Circlator",
+      "description": "A tool to circularize genome assemblies",
+      "website": "https://github.com/sanger-pathogens/circlator",
+      "license": "https://github.com/sanger-pathogens/circlator/blob/master/LICENSE",
+      "latest": "1.5.6",
+      "versions": [
+        "1.5.6",
+        "1.5.5"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/circlator/1.5.6"
+    },
+    {
+      "name": "circos",
+      "software": "Circos",
+      "description": "Circos is a software package for visualizing data and information",
+      "website": "https://circos.ca/",
+      "license": "https://circos.ca/",
+      "latest": "0.69.9",
+      "versions": [
+        "0.69.9",
+        "0.69-10"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/circos/0.69.9"
+    },
+    {
+      "name": "circulocov",
+      "software": "CirculoCov",
+      "description": "Circular-aware coverage estimations",
+      "website": "https://github.com/erinyoung/CirculoCov",
+      "license": "https://github.com/erinyoung/CirculoCov/blob/main/LICENSE",
+      "latest": "0.1.20240104",
+      "versions": [
+        "0.1.20240104"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/circulocov/0.1.20240104"
+    },
+    {
+      "name": "clair3",
+      "software": "CLAIR3",
+      "description": "A deep learning-based germline small variant caller for long-reads.",
+      "website": "https://github.com/HKU-BAL/Clair3",
+      "license": "https://github.com/HKU-BAL/Clair3/blob/master/LICENSE.md",
+      "latest": "2.0.3",
+      "versions": [
+        "2.0.3",
+        "2.0.2",
+        "2.0.1",
+        "2.0.0",
+        "1.2.0",
+        "1.1.0",
+        "1.0.10",
+        "1.0.9"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/clair3/2.0.3"
+    },
+    {
+      "name": "clustalo",
+      "software": "ClustalO",
+      "description": "Multiple sequence alignment program.",
+      "website": "http://www.clustal.org/omega/",
+      "license": "",
+      "latest": "1.2.4",
+      "versions": [
+        "1.2.4-2025",
+        "1.2.4"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/clustalo/1.2.4"
+    },
+    {
+      "name": "cluster-report-env",
+      "software": "cluster-report-env",
+      "description": "An r environment and script for generating a genome cluster report",
+      "website": "https://github.com/AbigailShockey/reports",
+      "license": "",
+      "latest": "1.1",
+      "versions": [
+        "1.1",
+        "1.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/cluster-report-env/1.1"
+    },
+    {
+      "name": "colorid",
+      "software": "colorid",
+      "description": "Experiments with using BIGSI data structure for metagenomic and QC applications",
+      "website": "https://github.com/hcdenbakker/colorid",
+      "license": "https://github.com/hcdenbakker/colorid/blob/master/LICENSE",
+      "latest": "0.1.4.3",
+      "versions": [
+        "0.1.4.3-jammy",
+        "0.1.4.3"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/colorid/0.1.4.3"
+    },
+    {
+      "name": "core-snp-filter",
+      "software": "Core-SNP-filter",
+      "description": "This is a tool to filter sites (i.e. columns) in a FASTA-format whole-genome pseudo-alignment",
+      "website": "https://github.com/rrwick/Core-SNP-filter",
+      "license": "https://github.com/rrwick/Core-SNP-filter/blob/main/LICENSE",
+      "latest": "0.2.0",
+      "versions": [
+        "0.2.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/core-snp-filter/0.2.0"
+    },
+    {
+      "name": "cutshaw-report-env",
+      "software": "cutshaw-report-env",
+      "description": "An r environment and script for generating a genome cluster report",
+      "website": "https://github.com/kevinlibuit/wgs_competency",
+      "license": "",
+      "latest": "1.0",
+      "versions": [
+        "1.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/cutshaw-report-env/1.0"
+    },
+    {
+      "name": "datasets-sars-cov-2",
+      "software": "datasets-sars-cov-2",
+      "description": "Benchmark datasets for WGS analysis of SARS-CoV-2.",
+      "website": "https://github.com/CDCgov/datasets-sars-cov-2",
+      "license": "https://github.com/CDCgov/datasets-sars-cov-2/blob/master/LICENSE",
+      "latest": "0.7.2",
+      "versions": [
+        "0.7.2",
+        "0.6.3",
+        "0.6.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/datasets-sars-cov-2/0.7.2"
+    },
+    {
+      "name": "diamond",
+      "software": "DIAMOND",
+      "description": "Accelerated BLAST compatible local sequence aligner.",
+      "website": "https://github.com/bbuchfink/diamond",
+      "license": "https://github.com/bbuchfink/diamond/blob/master/LICENSE",
+      "latest": "2.2.8",
+      "versions": [
+        "2.2.8",
+        "2.2.7",
+        "2.2.5",
+        "2.2.4",
+        "2.1.24",
+        "2.1.23",
+        "2.1.22",
+        "2.1.16",
+        "2.1.13",
+        "2.1.12",
+        "2.1.11",
+        "2.1.10",
+        "2.1.9"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/diamond/2.2.8"
+    },
+    {
+      "name": "dnaapler",
+      "software": "dnaapler",
+      "description": "Rotates chromosomes and more",
+      "website": "https://github.com/gbouras13/dnaapler",
+      "license": "MIT",
+      "latest": "1.4.0",
+      "versions": [
+        "1.4.0",
+        "1.3.0",
+        "1.2.0",
+        "1.1.0",
+        "1.0.1",
+        "0.8.1",
+        "0.8.0",
+        "0.7.0",
+        "0.5.1",
+        "0.5.0",
+        "0.4.0",
+        "0.1.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/dnaapler/1.4.0"
+    },
+    {
+      "name": "dorado",
+      "software": "dorado",
+      "description": "A tool for basecalling Fast5/Pod5 files from Oxford Nanopore sequencing",
+      "website": "https://github.com/nanoporetech/dorado",
+      "license": "https://github.com/nanoporetech/dorado/blob/master/LICENSE",
+      "latest": "0.8.3",
+      "versions": [
+        "2.1.2-cuda12.2.0-no_model",
+        "2.1.2-cuda12.2.0",
+        "1.4.0-cuda12.2.0-no_model",
+        "1.4.0-cuda12.2.0",
+        "1.1.0-cuda12.2.0-no_model",
+        "1.1.0-cuda12.2.0",
+        "0.9.0-cuda12.2.0-no_model",
+        "0.9.0-cuda12.2.0",
+        "0.8.3",
+        "0.8.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/dorado/0.8.3"
+    },
+    {
+      "name": "dragonflye",
+      "software": "dragonflye",
+      "description": "Conda environment for dragonflye. Dragonflye: Assemble bacterial isolate genomes from Nanopore reads.",
+      "website": "https://github.com/rpetit3/dragonflye",
+      "license": "GNU General Public License v3.0",
+      "latest": "1.2.1",
+      "versions": [
+        "1.2.1",
+        "1.2.0",
+        "1.1.2",
+        "1.1.1",
+        "1.0.14"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/dragonflye/1.2.1"
+    },
+    {
+      "name": "drprg",
+      "software": "Dr. PRG",
+      "description": "Antimicrobial resistance prediction",
+      "website": "https://github.com/mbhall88/drprg",
+      "license": "https://github.com/mbhall88/drprg/blob/main/LICENSE",
+      "latest": "0.1.1",
+      "versions": [
+        "0.1.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/drprg/0.1.1"
+    },
+    {
+      "name": "dsk",
+      "software": "DSK",
+      "description": "DSK is a k-mer counter for reads or genomes.",
+      "website": "https://github.com/GATB/dsk",
+      "license": "https://github.com/GATB/dsk/blob/master/LICENSE",
+      "latest": "2.3.3",
+      "versions": [
+        "2.3.3",
+        "0.0.100"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/dsk/2.3.3"
+    },
+    {
+      "name": "ectyper",
+      "software": "ECTyper",
+      "description": "Rapid assessment of genome bin quality using machine learning.",
+      "website": "https://github.com/phac-nml/ecoli_serotyping",
+      "license": "https://github.com/phac-nml/ecoli_serotyping/blob/master/LICENSE",
+      "latest": "2.0.0",
+      "versions": [
+        "2.0.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/ectyper/2.0.0"
+    },
+    {
+      "name": "elgato",
+      "software": "el_gato",
+      "description": "Epidemiology of Legionella : Genome-bAsed Typing",
+      "website": "https://github.com/CDCgov/el_gato",
+      "license": "https://github.com/CDCgov/el_gato/blob/main/LICENSE",
+      "latest": "1.24.1",
+      "versions": [
+        "1.24.1",
+        "1.23.0",
+        "1.22.0",
+        "1.21.2",
+        "1.21.0",
+        "1.20.2",
+        "1.20.1",
+        "1.20.0",
+        "1.19.0",
+        "1.18.2",
+        "1.15.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/elgato/1.24.1"
+    },
+    {
+      "name": "emboss",
+      "software": "EMBOSS",
+      "description": "EMBOSS is a free Open Source software analysis package specially developed for the needs of the molecular biology (e.g. EMBnet) user community. The software automatically copes with data in a variety of formats and even allows transparent retrieval of sequence data from the web.",
+      "website": "http://emboss.sourceforge.net",
+      "license": "http://emboss.sourceforge.net/licence/",
+      "latest": "6.6.0",
+      "versions": [
+        "6.6.0",
+        "6.4.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/emboss/6.6.0"
+    },
+    {
+      "name": "emmtyper",
+      "software": "emmtyper",
+      "description": "Conda environment for emmtyper. emmtyper is a command line tool for emm-typing of Streptococcus pyogenes using a de novo or complete assembly.",
+      "website": "https://github.com/MDU-PHL/emmtyper",
+      "license": "GNU General Public License v3.0",
+      "latest": "0.2.0",
+      "versions": [
+        "0.2.0-2609",
+        "0.2.0-2412",
+        "0.2.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/emmtyper/0.2.0"
+    },
+    {
+      "name": "emmtypingtool",
+      "software": "emm-typing-tool",
+      "description": "Assign emm type and subtype by querying the CDC M-type specific database",
+      "website": "https://github.com/phe-bioinformatics/emm-typing-tool",
+      "license": "https://raw.githubusercontent.com/phe-bioinformatics/emm-typing-tool/master/LICENCE",
+      "latest": "0.0.1",
+      "versions": [
+        "0.0.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/emmtypingtool/0.0.1"
+    },
+    {
+      "name": "enabrowsertools",
+      "software": "enaBrowserTools",
+      "description": "A set of scripts that interface with the ENA web services to download data from ENA.",
+      "website": "https://github.com/enasequence/enaBrowserTools",
+      "license": "https://github.com/enasequence/enaBrowserTools/blob/master/LICENSE",
+      "latest": "1.7.2",
+      "versions": [
+        "1.7.2",
+        "1.7.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/enabrowsertools/1.7.2"
+    },
+    {
+      "name": "etoki",
+      "software": "EToKi",
+      "description": "All methods related to Enterobase data analysis pipelines",
+      "website": "https://github.com/zheminzhou/EToKi",
+      "license": "https://github.com/zheminzhou/EToKi/blob/master/LICENSE",
+      "latest": "1.2.1",
+      "versions": [
+        "1.2.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/etoki/1.2.1"
+    },
+    {
+      "name": "falco",
+      "software": "falco",
+      "description": "A C++ drop-in replacement of FastQC to assess the quality of sequence read data",
+      "website": "https://github.com/smithlabcode/falco",
+      "license": "https://github.com/smithlabcode/falco/blob/master/LICENSE",
+      "latest": "2.0.3",
+      "versions": [
+        "2.0.3",
+        "2.0.2",
+        "2.0.1",
+        "1.3.2",
+        "1.3.0",
+        "1.2.5"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/falco/2.0.3"
+    },
+    {
+      "name": "fastani",
+      "software": "FastANI",
+      "description": "Fast alignment-free computation of whole-genome Average Nucleotide Identity",
+      "website": "https://github.com/ParBLiSS/FastANI",
+      "license": "https://github.com/ParBLiSS/FastANI/blob/master/LICENSE",
+      "latest": "1.34",
+      "versions": [
+        "1.34-RGDV2",
+        "1.34",
+        "1.33-RGDv2",
+        "1.33",
+        "1.32",
+        "1.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/fastani/1.34"
+    },
+    {
+      "name": "fasten",
+      "software": "fasten",
+      "description": "Interleaved fastq file QC and manipulation",
+      "website": "https://github.com/lskatz/fasten",
+      "license": "https://github.com/lskatz/fasten/blob/master/LICENSE",
+      "latest": "0.9.10",
+      "versions": [
+        "0.9.10",
+        "0.9.0",
+        "0.8.7",
+        "0.8.5",
+        "0.8.1",
+        "0.7.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/fasten/0.9.10"
+    },
+    {
+      "name": "fastp",
+      "software": "fastp",
+      "description": "An ultra-fast all-in-one FASTQ preprocessor",
+      "website": "https://github.com/OpenGene/fastp",
+      "license": "https://github.com/OpenGene/fastp/blob/master/LICENSE",
+      "latest": "1.4.0",
+      "versions": [
+        "1.4.0",
+        "1.3.7",
+        "1.3.6",
+        "1.3.3",
+        "1.3.2",
+        "1.3.1",
+        "1.1.0",
+        "1.0.1",
+        "0.24.1",
+        "0.24.0",
+        "0.23.4",
+        "0.23.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/fastp/1.4.0"
+    },
+    {
+      "name": "fastplong",
+      "software": "fastplong",
+      "description": "Ultrafast preprocessing and quality control for long reads",
+      "website": "https://github.com/OpenGene/fastplong",
+      "license": "https://github.com/OpenGene/fastplong/blob/main/LICENSE",
+      "latest": "0.7.1",
+      "versions": [
+        "0.7.1",
+        "0.7.0",
+        "0.4.1",
+        "0.2.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/fastplong/0.7.1"
+    },
+    {
+      "name": "fastq-scan",
+      "software": "fastq-scan",
+      "description": "Output FASTQ summary statistics in JSON format",
+      "website": "https://github.com/rpetit3/fastq-scan",
+      "license": "https://github.com/rpetit3/fastq-scan/blob/master/LICENSE",
+      "latest": "1.0.1",
+      "versions": [
+        "1.0.1",
+        "1.0.0",
+        "0.4.4",
+        "0.4.3"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/fastq-scan/1.0.1"
+    },
+    {
+      "name": "fastqc",
+      "software": "FASTQC",
+      "description": "A quality control analysis tool for high throughput sequencing data",
+      "website": "https://www.bioinformatics.babraham.ac.uk/projects/fastqc/",
+      "license": "https://github.com/s-andrews/FastQC/blob/master/LICENSE.txt",
+      "latest": "0.13.0",
+      "versions": [
+        "0.13.0",
+        "0.12.1",
+        "0.11.9",
+        "0.11.8"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/fastqc/0.13.0"
+    },
+    {
+      "name": "fasttree",
+      "software": "Fasttree",
+      "description": "Infers approximately-maximum-likelihood phylogenetic trees from alignments of nucleotide or protein sequences",
+      "website": "https://github.com/morgannprice/fasttree",
+      "license": "https://github.com/morgannprice/fasttree/blob/main/LICENSE",
+      "latest": "2.2.0",
+      "versions": [
+        "2.2.0",
+        "2.1.11"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/fasttree/2.2.0"
+    },
+    {
+      "name": "filtlong",
+      "software": "Filtlong",
+      "description": "Filters long reads by quality and length. Can use Illumina reads as reference.",
+      "website": "https://github.com/rrwick/Filtlong",
+      "license": "https://github.com/rrwick/Filtlong/blob/master/LICENSE",
+      "latest": "0.3.1",
+      "versions": [
+        "0.3.1",
+        "0.2.1",
+        "0.2.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/filtlong/0.3.1"
+    },
+    {
+      "name": "flash",
+      "software": "FLASH",
+      "description": "FLASH (Fast Length Adjustment of Short Reads): merges overlapping paired-end reads",
+      "website": "http://ccb.jhu.edu/software/FLASH",
+      "license": "https://github.com/ebiggers/flash/blob/master/COPYING",
+      "latest": "1.2.11",
+      "versions": [
+        "1.2.11"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/flash/1.2.11"
+    },
+    {
+      "name": "flye",
+      "software": "Flye",
+      "description": "Fast and accurate de novo assembler for single molecule sequencing reads",
+      "website": "https://github.com/fenderglass/Flye",
+      "license": "https://github.com/fenderglass/Flye/blob/flye/LICENSE",
+      "latest": "2.9.6",
+      "versions": [
+        "2.9.6",
+        "2.9.5",
+        "2.9.4",
+        "2.9.3",
+        "2.9.2",
+        "2.9.1",
+        "2.9",
+        "2.8",
+        "2.7",
+        "2.5"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/flye/2.9.6"
+    },
+    {
+      "name": "freebayes",
+      "software": "FreeBayes",
+      "description": "FreeBayes is a haplotype-based variant detector and is a great tool for calling variants from a population.",
+      "website": "https://github.com/freebayes/freebayes",
+      "license": "https://github.com/freebayes/freebayes/blob/master/LICENSE",
+      "latest": "1.3.10",
+      "versions": [
+        "1.3.10",
+        "1.3.9",
+        "1.3.8",
+        "1.3.7",
+        "1.3.6"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/freebayes/1.3.10"
+    },
+    {
+      "name": "freyja",
+      "software": "Freyja",
+      "description": "Freyja is a tool to recover relative lineage abundances from mixed SARS-CoV-2 samples from a sequencing dataset (BAM aligned to the Hu-1 reference)",
+      "website": "https://github.com/andersen-lab/Freyja",
+      "license": "https://github.com/andersen-lab/Freyja/blob/main/LICENSE",
+      "latest": "2.0.7",
+      "versions": [
+        "2.0.7",
+        "2.0.5",
+        "2.0.3",
+        "2.0.2",
+        "2.0.1",
+        "2.0.0",
+        "1.5.3",
+        "1.5.2-bf",
+        "1.5.2",
+        "1.5.1",
+        "1.5.0",
+        "1.4.9",
+        "1.4.8",
+        "1.4.7",
+        "1.4.5",
+        "1.4.4",
+        "1.4.3",
+        "1.4.2_update",
+        "1.4.2",
+        "1.3.12",
+        "1.3.11",
+        "1.3.10",
+        "1.3.9",
+        "1.3.8",
+        "1.3.7",
+        "1.3.4",
+        "1.3.2",
+        "1.3.1",
+        "1.2.1",
+        "1.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/freyja/2.0.7"
+    },
+    {
+      "name": "gambit",
+      "software": "GAMBIT",
+      "description": "Rapid genomic-distance comparison for taxonomic identification of microbial pathogens",
+      "website": "https://github.com/jlumpe/gambit",
+      "license": "https://github.com/jlumpe/gambit/blob/master/LICENSE",
+      "latest": "1.2.0",
+      "versions": [
+        "1.2.0",
+        "1.1.0",
+        "1.0.0",
+        "0.5.0",
+        "0.4.0",
+        "0.3.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/gambit/1.2.0"
+    },
+    {
+      "name": "gamma",
+      "software": "GAMMA",
+      "description": "Gene Allele Mutation Microbial Assessment",
+      "website": "https://github.com/rastanton/GAMMA/",
+      "license": "Apache 2.0",
+      "latest": "2.2",
+      "versions": [
+        "2.2",
+        "2.1",
+        "1.4"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/gamma/2.2"
+    },
+    {
+      "name": "genoflu",
+      "software": "genoflu",
+      "description": "Uses BLAST to detect whole-genome flu genotype",
+      "website": "https://github.com/USDA-VS/GenoFLU",
+      "license": "https://github.com/USDA-VS/GenoFLU/blob/main/LICENSE",
+      "latest": "1.08",
+      "versions": [
+        "1.08",
+        "1.07",
+        "1.06",
+        "1.05",
+        "1.03"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/genoflu/1.08"
+    },
+    {
+      "name": "genomad",
+      "software": "geNomad",
+      "description": "Identification of mobile genetic elements",
+      "website": "https://github.com/apcamargo/genomad",
+      "license": "https://github.com/apcamargo/genomad/blob/main/LICENSE",
+      "latest": "1.13.0",
+      "versions": [
+        "1.13.0",
+        "1.12.0",
+        "1.11.2",
+        "1.11.1",
+        "1.11.0",
+        "1.8.1",
+        "1.8.0",
+        "1.7.4"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/genomad/1.13.0"
+    },
+    {
+      "name": "genovi",
+      "software": "GenoVi",
+      "description": "Visualizing circos plots",
+      "website": "https://github.com/robotoD/GenoVi",
+      "license": "https://github.com/robotoD/GenoVi/blob/main/LICENSE.txt",
+      "latest": "0.4.3",
+      "versions": [
+        "0.4.3"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/genovi/0.4.3"
+    },
+    {
+      "name": "gfastats",
+      "software": "gfastats",
+      "description": "The swiss army knife for genome assembly.",
+      "website": "https://github.com/vgl-hub/gfastats",
+      "license": "https://github.com/vgl-hub/gfastats/blob/main/LICENSE",
+      "latest": "1.3.11",
+      "versions": [
+        "1.3.11",
+        "1.3.10",
+        "1.3.7",
+        "1.3.6"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/gfastats/1.3.11"
+    },
+    {
+      "name": "gotree",
+      "software": "gotree",
+      "description": "GoTree is a set of command line tools to manipulate phylogenetic trees",
+      "website": "https://github.com/evolbioinfo/gotree",
+      "license": "https://github.com/evolbioinfo/gotree/blob/master/LICENSE",
+      "latest": "0.5.2",
+      "versions": [
+        "0.5.2",
+        "0.5.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/gotree/0.5.2"
+    },
+    {
+      "name": "grandeur_ref",
+      "software": "References for UPHL-BioNGS/Grandeur",
+      "description": "Reference genomes for Grandeur",
+      "website": "https://github.com/UPHL-BioNGS/Grandeur",
+      "license": "",
+      "latest": "4.6",
+      "versions": [
+        "4.6",
+        "4.5"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/grandeur_ref/4.6"
+    },
+    {
+      "name": "gubbins",
+      "software": "Gubbins",
+      "description": "Genealogies Unbiased By recomBinations In Nucleotide Sequences",
+      "website": "https://github.com/nickjcroucher/gubbins",
+      "license": "https://github.com/nickjcroucher/gubbins/blob/master/LICENSE",
+      "latest": "3.4.1",
+      "versions": [
+        "3.4.1",
+        "3.3.5",
+        "3.3.4",
+        "3.3.3"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/gubbins/3.4.1"
+    },
+    {
+      "name": "heatcluster",
+      "software": "HeatCluster",
+      "description": "Creates a heatmap from SNP-dists output",
+      "website": "https://github.com/erinyoung/heatcluster",
+      "license": "https://github.com/erinyoung/heatcluster/blob/main/LICENSE",
+      "latest": "1.3.0",
+      "versions": [
+        "1.3.0",
+        "1.0.2c"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/heatcluster/1.3.0"
+    },
+    {
+      "name": "hicexplorer",
+      "software": "HiCExplorer",
+      "description": "A powerful and easy to use set of tools to process, normalize and visualize Hi-C data",
+      "website": "https://github.com/deeptools/HiCExplorer",
+      "license": "https://github.com/deeptools/HiCExplorer/blob/master/LICENSE",
+      "latest": "3.7.6",
+      "versions": [
+        "3.7.6"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/hicexplorer/3.7.6"
+    },
+    {
+      "name": "hifiasm",
+      "software": "hifiasm",
+      "description": "Hifiasm is a fast haplotype-resolved de novo assembler initially designed for PacBio HiFi reads",
+      "website": "https://github.com/chhylp123/hifiasm",
+      "license": "https://github.com/chhylp123/hifiasm/blob/master/LICENSE",
+      "latest": "0.25.0",
+      "versions": [
+        "0.25.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/hifiasm/0.25.0"
+    },
+    {
+      "name": "hifiasm-meta",
+      "software": "hifiasm-meta",
+      "description": "A hifiasm fork for metagenome assembly using Hifi reads",
+      "website": "https://github.com/xfengnefx/hifiasm-meta",
+      "license": "https://github.com/xfengnefx/hifiasm-meta/blob/meta/LICENSE",
+      "latest": "0.3.5",
+      "versions": [
+        "0.3.5"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/hifiasm-meta/0.3.5"
+    },
+    {
+      "name": "hmmer",
+      "software": "HMMER",
+      "description": "Biological sequence analysis using profile hidden Markov models",
+      "website": "http://hmmer.org/",
+      "license": "https://github.com/EddyRivasLab/hmmer/blob/master/LICENSE",
+      "latest": "3.4",
+      "versions": [
+        "3.4",
+        "3.3.2",
+        "3.3"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/hmmer/3.4"
+    },
+    {
+      "name": "hocort",
+      "software": "hocort",
+      "description": "",
+      "website": "",
+      "license": "",
+      "latest": "1.2.2",
+      "versions": [
+        "1.2.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/hocort/1.2.2"
+    },
+    {
+      "name": "homopolish",
+      "software": "homopolish",
+      "description": "Genome polisher  developed for Nanopore and extended for PacBioCLR",
+      "website": "https://github.com/ythuang0522/homopolish",
+      "license": "https://github.com/ythuang0522/homopolish/blob/master/LICENSE",
+      "latest": "0.4.1",
+      "versions": [
+        "0.4.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/homopolish/0.4.1"
+    },
+    {
+      "name": "hostile",
+      "software": "hostile",
+      "description": "Precise host read removal.",
+      "website": "https://github.com/bede/hostile",
+      "license": "",
+      "latest": "2.0.2",
+      "versions": [
+        "2.0.2",
+        "2.0.1",
+        "2.0.0",
+        "1.1.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/hostile/2.0.2"
+    },
+    {
+      "name": "htslib",
+      "software": "htslib",
+      "description": "A C library for reading/writing high-throughput sequencing data",
+      "website": "https://github.com/samtools/htslib",
+      "license": "https://github.com/samtools/htslib/blob/develop/LICENSE",
+      "latest": "1.24",
+      "versions": [
+        "1.24",
+        "1.23.1",
+        "1.23",
+        "1.22.1",
+        "1.21",
+        "1.20.c",
+        "1.20",
+        "1.19",
+        "1.18",
+        "1.17",
+        "1.16",
+        "1.15",
+        "1.14"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/htslib/1.24"
+    },
+    {
+      "name": "igv-reports",
+      "software": "IGV Reports",
+      "description": "A Python application to generate self-contained HTML reports for variant review and other genomic applications.",
+      "website": "https://github.com/igvteam/igv-reports",
+      "license": "https://github.com/igvteam/igv-reports/blob/master/LICENSE.md",
+      "latest": "1.17.0",
+      "versions": [
+        "1.17.0",
+        "1.16.3",
+        "1.16.0",
+        "1.15.1",
+        "1.12.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/igv-reports/1.17.0"
+    },
+    {
+      "name": "integron_finder",
+      "software": "Integron Finder",
+      "description": "Finds integrons in DNA sequences",
+      "website": "https://github.com/gem-pasteur/Integron_Finder",
+      "license": "https://github.com/gem-pasteur/Integron_Finder/blob/master/COPYING",
+      "latest": "2.0.5",
+      "versions": [
+        "2.0.5"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/integron_finder/2.0.5"
+    },
+    {
+      "name": "iqtree",
+      "software": "IQ-Tree",
+      "description": "Efficient software for phylogenomic inference",
+      "website": "http://www.iqtree.org/",
+      "license": "https://github.com/Cibiv/IQ-TREE/blob/master/LICENSE",
+      "latest": "1.6.7",
+      "versions": [
+        "1.6.7"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/iqtree/1.6.7"
+    },
+    {
+      "name": "iqtree2",
+      "software": "IQ-Tree2",
+      "description": "Efficient software for phylogenomic inference",
+      "website": "http://www.iqtree.org/",
+      "license": "https://github.com/iqtree/iqtree2/blob/master/LICENSE",
+      "latest": "2.4.0",
+      "versions": [
+        "2.4.0",
+        "2.3.6",
+        "2.3.4",
+        "2.3.1",
+        "2.2.2.7",
+        "2.2.2.6",
+        "2.2.2.2",
+        "2.1.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/iqtree2/2.4.0"
+    },
+    {
+      "name": "iqtree3",
+      "software": "IQ-TREE 3",
+      "description": "Efficient and versatile phylogenomic software by maximum likelihood",
+      "website": "http://www.iqtree.org/",
+      "license": "https://github.com/iqtree/iqtree3/blob/master/LICENSE",
+      "latest": "3.1.4",
+      "versions": [
+        "3.1.4",
+        "3.1.3",
+        "3.1.2",
+        "3.1.1",
+        "3.0.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/iqtree3/3.1.4"
+    },
+    {
+      "name": "irma",
+      "software": "IRMA",
+      "description": "IRMA was designed for the robust assembly, variant calling, and phasing of highly variable RNA viruses. Currently IRMA is deployed with modules for influenza, ebolavirus and coronavirus.",
+      "website": "https://github.com/CDCgov/irma",
+      "license": "https://github.com/CDCgov/irma/blob/master/LICENSE",
+      "latest": "1.4.0",
+      "versions": [
+        "1.4.0",
+        "1.3.5",
+        "1.3.4",
+        "1.3.2",
+        "1.3.1",
+        "1.3.0",
+        "1.2.0",
+        "1.1.4",
+        "1.1.3",
+        "1.1.2",
+        "1.0.3",
+        "1.0.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/irma/1.4.0"
+    },
+    {
+      "name": "ispcr",
+      "software": "isPcr",
+      "description": "In-Slico PCR",
+      "website": "https://users.soe.ucsc.edu/~kent/",
+      "license": "All modules are copyright 2000-2004 by Jim Kent. License is hereby granted for personal, academic, and non-profit use.",
+      "latest": "33",
+      "versions": [
+        "33"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/ispcr/33"
+    },
+    {
+      "name": "ivar",
+      "software": "iVar",
+      "description": "Computational package that contains functions broadly useful for viral amplicon-based sequencing.",
+      "website": "https://github.com/andersen-lab/ivar",
+      "license": "https://github.com/andersen-lab/ivar/blob/master/LICENSE",
+      "latest": "1.4.4",
+      "versions": [
+        "1.4.4-aligners",
+        "1.4.4",
+        "1.4.3",
+        "1.4.2",
+        "1.4.1",
+        "1.3.2",
+        "1.3.1_Titan",
+        "1.3.1",
+        "1.3",
+        "1.2.2_artic20200528",
+        "1.2.1-SC2",
+        "1.2.1",
+        "1.1-SC2",
+        "1.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/ivar/1.4.4"
+    },
+    {
+      "name": "juicer",
+      "software": "Juicer",
+      "description": "A One-Click System for Analyzing Loop-Resolution Hi-C Experiments",
+      "website": "https://github.com/theaidenlab/Juicer",
+      "license": "https://github.com/theaidenlab/Juicer/blob/master/LICENSE",
+      "latest": "1.6",
+      "versions": [
+        "1.6"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/juicer/1.6"
+    },
+    {
+      "name": "kaptive",
+      "software": "Kaptive",
+      "description": "Report information about surface polysaccharide loci for Klebsiella pneumoniae species complex and Acinetobacter baumannii genome assemblies",
+      "website": "https://github.com/klebgenomics/Kaptive/",
+      "license": "https://github.com/klebgenomics/Kaptive/blob/master/LICENSE",
+      "latest": "3.3.2",
+      "versions": [
+        "3.3.2",
+        "3.2.1",
+        "3.2.0",
+        "3.1.0",
+        "3.0.0b6",
+        "2.0.8",
+        "2.0.5",
+        "2.0.3",
+        "2.0.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/kaptive/3.3.2"
+    },
+    {
+      "name": "kleborate",
+      "software": "Kleborate",
+      "description": "tool to screen genome assemblies of Klebsiella pneumoniae and the Klebsiella pneumoniae species complex (KpSC)",
+      "website": "https://github.com/katholt/Kleborate",
+      "license": "https://github.com/katholt/Kleborate/blob/master/LICENSE",
+      "latest": "3.2.4",
+      "versions": [
+        "3.2.4-micromamba",
+        "3.2.4",
+        "3.1.3",
+        "3.1.2",
+        "2.4.1",
+        "2.3.2-2023-05",
+        "2.3.2",
+        "2.2.0",
+        "2.1.0",
+        "2.0.4"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/kleborate/3.2.4"
+    },
+    {
+      "name": "kma",
+      "software": "kma",
+      "description": "K-mer alignment of raw reads against a database",
+      "website": "https://bitbucket.org/genomicepidemiology/kma/src/master/",
+      "license": "https://bitbucket.org/genomicepidemiology/kma/src/master/",
+      "latest": "1.6.4",
+      "versions": [
+        "1.6.4",
+        "1.5.2",
+        "1.4.17",
+        "1.4.14",
+        "1.4.10",
+        "1.2.21"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/kma/1.6.4"
+    },
+    {
+      "name": "kraken",
+      "software": "Kraken",
+      "description": "Taxonomic sequence classifier",
+      "website": "https://github.com/DerrickWood/kraken",
+      "license": "https://github.com/DerrickWood/kraken/blob/master/LICENSE",
+      "latest": "1.1.1",
+      "versions": [
+        "1.1.1-no-db",
+        "1.1.1",
+        "1.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/kraken/1.1.1"
+    },
+    {
+      "name": "kraken2",
+      "software": "Kraken2",
+      "description": "Taxonomic sequence classifier",
+      "website": "https://github.com/DerrickWood/kraken2",
+      "license": "https://github.com/DerrickWood/kraken2/blob/master/LICENSE",
+      "latest": "2.17.1",
+      "versions": [
+        "2.17.1-viral-20260626",
+        "2.17.1-viral-20251015",
+        "2.17.1",
+        "2.1.6-viral-20250402",
+        "2.1.6",
+        "2.1.5",
+        "2.1.4",
+        "2.1.3",
+        "2.1.2",
+        "2.1.1-no-db",
+        "2.1.0-no-db",
+        "2.0.9-beta-no-db",
+        "2.0.9-beta",
+        "2.0.8-beta-no-db",
+        "2.0.8-beta_hv",
+        "2.0.8-beta"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/kraken2/2.17.1"
+    },
+    {
+      "name": "krakentools",
+      "software": "KrakenTools",
+      "description": "KrakenTools is a set of tools for processing Kraken output",
+      "website": "https://github.com/jenniferlu717/KrakenTools",
+      "license": "https://github.com/jenniferlu717/KrakenTools/blob/master/LICENSE",
+      "latest": "1.2.1",
+      "versions": [
+        "d4a2fbe",
+        "1.2.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/krakentools/1.2.1"
+    },
+    {
+      "name": "krakenuniq",
+      "software": "KrakenUniq",
+      "description": "Taxonomic sequence classifier",
+      "website": "https://github.com/fbreitwieser/krakenuniq",
+      "license": "https://github.com/fbreitwieser/krakenuniq/blob/master/LICENSE.GPL-3.0",
+      "latest": "1.0.4",
+      "versions": [
+        "1.0.4"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/krakenuniq/1.0.4"
+    },
+    {
+      "name": "krocus",
+      "software": "krocus",
+      "description": "Predict a sequence type directly from uncorrected long reads",
+      "website": "https://github.com/andrewjpage/krocus/",
+      "license": "https://github.com/andrewjpage/krocus/blob/master/LICENSE",
+      "latest": "1.0.3",
+      "versions": [
+        "1.0.3"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/krocus/1.0.3"
+    },
+    {
+      "name": "krona",
+      "software": "krona",
+      "description": "Krona Tools is a set of scripts to create Krona charts from several Bioinformatics tools as well as from text and XML files.",
+      "website": "https://github.com/marbl/Krona",
+      "license": "https://github.com/marbl/Krona/blob/master/KronaTools/LICENSE.txt",
+      "latest": "2.8.1",
+      "versions": [
+        "2.8.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/krona/2.8.1"
+    },
+    {
+      "name": "ksnp3",
+      "software": "kSNP3",
+      "description": "K-mer-based phylgenetic inference",
+      "website": "https://github.com/cdeanj/kSNP3/blob/master/kSNP3",
+      "license": "",
+      "latest": "3.1",
+      "versions": [
+        "3.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/ksnp3/3.1"
+    },
+    {
+      "name": "ksnp4",
+      "software": "kSNP",
+      "description": "K-mer-based phylogenetic inference",
+      "website": "https://sourceforge.net/projects/ksnp/",
+      "license": "https://github.com/kissake/kSNP${KSNPVER}/blob/%40/THE%20BSD%20OPENSOURCE%20LICENSE.pdf",
+      "latest": "4.1",
+      "versions": [
+        "4.1-2607",
+        "4.1",
+        "4.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/ksnp4/4.1"
+    },
+    {
+      "name": "label",
+      "software": "Label",
+      "description": "Rapid annotation of influenza",
+      "website": "https://github.com/CDCgov/label",
+      "license": "https://github.com/CDCgov/label/blob/master/LICENSE",
+      "latest": "0.7.3",
+      "versions": [
+        "0.7.3",
+        "0.7.2",
+        "0.7.1",
+        "0.6.4"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/label/0.7.3"
+    },
+    {
+      "name": "legsta",
+      "software": "Legsta",
+      "description": "In silico Legionella pneumophila Sequence Based Typing (SBT)",
+      "website": "https://github.com/tseemann/legsta",
+      "license": "https://github.com/tseemann/legsta/blob/master/LICENSE",
+      "latest": "0.5.1",
+      "versions": [
+        "0.5.1",
+        "0.3.7"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/legsta/0.5.1"
+    },
+    {
+      "name": "liftoff",
+      "software": "liftoff",
+      "description": "A tool that accurately maps annotations in GFF or GTF between assemblies of the same, or closely-related species.",
+      "website": "https://github.com/agshumate/Liftoff",
+      "license": "https://github.com/agshumate/Liftoff/blob/master/LICENSE.md",
+      "latest": "1.6.3",
+      "versions": [
+        "1.6.3"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/liftoff/1.6.3"
+    },
+    {
+      "name": "lima",
+      "software": "Lima",
+      "description": "The PacBio Barcode Demultiplixer & Primer Remover",
+      "website": "https://github.com/PacificBiosciences/barcoding",
+      "license": "https://github.com/PacificBiosciences/barcoding/blob/master/LICENSE",
+      "latest": "26.2.1",
+      "versions": [
+        "26.2.1",
+        "2.13.0-Rscripts",
+        "2.13.0",
+        "2.12.0-Rscripts",
+        "2.12.0",
+        "2.9.0-Rscripts",
+        "2.9.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/lima/26.2.1"
+    },
+    {
+      "name": "lissero",
+      "software": "LisSero",
+      "description": "In silico serogroup typing of Listeria monocytogenes",
+      "website": "https://github.com/MDU-PHL/LisSero",
+      "license": "https://github.com/MDU-PHL/LisSero/blob/master/LICENSE",
+      "latest": "0.4.10",
+      "versions": [
+        "0.4.10"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/lissero/0.4.10"
+    },
+    {
+      "name": "lja",
+      "software": "La Jolla Assembler",
+      "description": "A tool for genome assembly from PacBio HiFI reads based on de Bruijn graphs.",
+      "website": "https://github.com/AntonBankevich/LJA",
+      "license": "https://github.com/AntonBankevich/LJA/blob/main/LICENSE",
+      "latest": "0.2",
+      "versions": [
+        "0.2-bugfix",
+        "0.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/lja/0.2"
+    },
+    {
+      "name": "longreadsum",
+      "software": "LONGREADSUM",
+      "description": "A fast and flexible QC tool for long read sequencing data",
+      "website": "https://github.com/WGLab/LongReadSum",
+      "license": "https://github.com/WGLab/LongReadSum/blob/main/LICENSE",
+      "latest": "1.6.0",
+      "versions": [
+        "1.6.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/longreadsum/1.6.0"
+    },
+    {
+      "name": "longshot",
+      "software": "longshot",
+      "description": "A variant calling tool for noisy reads",
+      "website": "https://github.com/pjedge/longshot",
+      "license": "https://github.com/pjedge/longshot/blob/master/LICENSE",
+      "latest": "1.0.0",
+      "versions": [
+        "1.0.0",
+        "0.4.5"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/longshot/1.0.0"
+    },
+    {
+      "name": "lrge",
+      "software": "lrge",
+      "description": "Long Read-based Genome size Estimation from overlaps",
+      "website": "https://github.com/mbhall88/lrge",
+      "license": "https://github.com/mbhall88/lrge/blob/main/LICENSE",
+      "latest": "1.0.0",
+      "versions": [
+        "1.0.0",
+        "0.3.0",
+        "0.2.1",
+        "0.2.0",
+        "0.1.3"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/lrge/1.0.0"
+    },
+    {
+      "name": "lyveset",
+      "software": "Lyve-SET",
+      "description": "LYVE-SET, a method of using hqSNPs to create a phylogeny, especially for outbreak investigations",
+      "website": "https://github.com/lskatz/lyve-SET",
+      "license": "https://github.com/lskatz/lyve-SET/blob/master/LICENSE",
+      "latest": "2.0.1",
+      "versions": [
+        "2.0.1",
+        "1.1.4f"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/lyveset/2.0.1"
+    },
+    {
+      "name": "mafft",
+      "software": "MAFFT",
+      "description": "Multiple alignment program for amino acid or nucleotide sequences",
+      "website": "https://gitlab.com/sysimm/mafft",
+      "license": "https://mafft.cbrc.jp/alignment/software/license.txt",
+      "latest": "7.526",
+      "versions": [
+        "7.526",
+        "7.520",
+        "7.505",
+        "7.475",
+        "7.450"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/mafft/7.526"
+    },
+    {
+      "name": "mash",
+      "software": "Mash",
+      "description": "Fast genome and metagenome distance estimation using MinHash",
+      "website": "https://mash.readthedocs.io/en/latest/index.html",
+      "license": "https://github.com/marbl/Mash/blob/master/LICENSE.txt",
+      "latest": "2.3",
+      "versions": [
+        "2.3-RefSeqProkv237",
+        "2.3-RefSeqProkv236",
+        "2.3-RefSeqProkv235",
+        "2.3-CBIRDv2",
+        "2.3",
+        "2.2",
+        "2.1-from-source",
+        "2.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/mash/2.3"
+    },
+    {
+      "name": "mashtree",
+      "software": "mashtree",
+      "description": "Create a tree using Mash distances",
+      "website": "https://github.com/lskatz/mashtree",
+      "license": "https://github.com/lskatz/mashtree/blob/master/LICENSE",
+      "latest": "1.4.6",
+      "versions": [
+        "1.4.6",
+        "1.2.0",
+        "1.0.4",
+        "0.57.0",
+        "0.52.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/mashtree/1.4.6"
+    },
+    {
+      "name": "masurca",
+      "software": "masurca",
+      "description": "Genome Assembly and Analysis",
+      "website": "https://github.com/alekseyzimin/masurca",
+      "license": "https://github.com/alekseyzimin/masurca/blob/master/LICENSE.txt",
+      "latest": "4.1.0",
+      "versions": [
+        "4.1.0",
+        "4.0.9",
+        "4.0.8"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/masurca/4.1.0"
+    },
+    {
+      "name": "medaka",
+      "software": "Medaka",
+      "description": "Consensus sequence correction provided by ONT Research",
+      "website": "https://github.com/nanoporetech/medaka",
+      "license": "https://github.com/nanoporetech/medaka/blob/master/LICENSE.md",
+      "latest": "2.2.2",
+      "versions": [
+        "2.2.2",
+        "2.2.1",
+        "2.2.0",
+        "2.1.1",
+        "2.1.0",
+        "2.0.1",
+        "2.0.0",
+        "1.2.0",
+        "1.0.1",
+        "0.8.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/medaka/2.2.2"
+    },
+    {
+      "name": "meningotype",
+      "software": "meningotype",
+      "description": "In silico typing of Neisseria meningitidis",
+      "website": "https://github.com/MDU-PHL/meningotype",
+      "license": "https://github.com/MDU-PHL/meningotype?tab=GPL-3.0-1-ov-file#readme",
+      "latest": "0.8.5",
+      "versions": [
+        "0.8.5"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/meningotype/0.8.5"
+    },
+    {
+      "name": "merqury",
+      "software": "Merqury",
+      "description": "Evaluate genome assemblies with k-mers and more",
+      "website": "https://github.com/marbl/merqury",
+      "license": "https://github.com/marbl/merqury/blob/master/LICENSE",
+      "latest": "1.4.1",
+      "versions": [
+        "1.4.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/merqury/1.4.1"
+    },
+    {
+      "name": "metamdbg",
+      "software": "metaMDBG",
+      "description": "A fast and memory-efficient assembler designed for long and accurate metagenomics reads (e.g. PacBio HiFi, Nanopore R10).",
+      "website": "https://github.com/GaetanBenoitDev/metaMDBG",
+      "license": "https://github.com/GaetanBenoitDev/metaMDBG/blob/main/LICENSE.md",
+      "latest": "1.4",
+      "versions": [
+        "1.4"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/metamdbg/1.4"
+    },
+    {
+      "name": "metaphlan",
+      "software": "MetaPhlAn",
+      "description": "MetaPhlAn is a computational tool for species-level microbial profiling from metagenomic shotgun sequencing data",
+      "website": "https://github.com/biobakery/MetaPhlAn",
+      "license": "https://github.com/biobakery/MetaPhlAn/blob/master/license.txt",
+      "latest": "4.2.6",
+      "versions": [
+        "4.2.6",
+        "4.2.4",
+        "4.2.2",
+        "4.1.1",
+        "4.1.0",
+        "3.0.3-no-db",
+        "3.0.3"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/metaphlan/4.2.6"
+    },
+    {
+      "name": "midas",
+      "software": "MIDAS",
+      "description": "Metagenomic Intra-Species Diversity Analysis System",
+      "website": "https://github.com/snayfach/MIDAS",
+      "license": "https://github.com/snayfach/MIDAS/blob/master/LICENSE",
+      "latest": "1.3.2",
+      "versions": [
+        "1.3.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/midas/1.3.2"
+    },
+    {
+      "name": "minibwa",
+      "software": "minibwa",
+      "description": "Aligns short reads against a reference genome; it is 3x as fast as bwa-mem and 2x as fast as bwa-mem2 at comparable accuracy.",
+      "website": "https://github.com/lh3/minibwa",
+      "license": "https://github.com/lh3/minibwa/blob/master/LICENSE.txt",
+      "latest": "0.7",
+      "versions": [
+        "0.7",
+        "0.4"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/minibwa/0.7"
+    },
+    {
+      "name": "minimap2",
+      "software": "Minimap2",
+      "description": "versatile sequence alignment program that aligns DNA or mRNA sequences against a large reference database",
+      "website": "https://github.com/lh3/minimap2",
+      "license": "https://github.com/lh3/minimap2/blob/master/LICENSE.txt",
+      "latest": "2.31",
+      "versions": [
+        "2.31",
+        "2.30",
+        "2.29",
+        "2.28",
+        "2.27",
+        "2.26",
+        "2.25",
+        "2.24",
+        "2.23",
+        "2.22",
+        "2.21",
+        "2.18",
+        "2.17"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/minimap2/2.31"
+    },
+    {
+      "name": "minipolish",
+      "software": "minipolish",
+      "description": "Racon polishing for GFA graphs produced by miniasm",
+      "website": "https://github.com/rrwick/Minipolish",
+      "license": "https://github.com/rrwick/Minipolish/blob/main/LICENSE",
+      "latest": "0.2.1",
+      "versions": [
+        "0.2.1",
+        "0.2.0",
+        "0.1.3"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/minipolish/0.2.1"
+    },
+    {
+      "name": "mlst",
+      "software": "mlst",
+      "description": "Scan contig files against PubMLST typing schemes",
+      "website": "https://github.com/tseemann/mlst",
+      "license": "https://github.com/tseemann/mlst/blob/master/LICENSE",
+      "latest": "2.35.0",
+      "versions": [
+        "2.35.0",
+        "2.32.2",
+        "2.28.1",
+        "2.25.0",
+        "2.23.0-2024-12-31",
+        "2.23.0-2024-03",
+        "2.23.0-2024-01",
+        "2.23.0-2023-08",
+        "2.23.0-2023-07",
+        "2.23.0",
+        "2.22.1",
+        "2.22.0",
+        "2.19.0",
+        "2.17.6",
+        "2.16.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/mlst/2.35.0"
+    },
+    {
+      "name": "mmseqs2",
+      "software": "MMseqs2",
+      "description": "MMseqs2 (Many-against-Many sequence searching) is a software suite to search and cluster huge protein and nucleotide sequence sets.",
+      "website": "https://github.com/soedinglab/MMseqs2",
+      "license": "https://github.com/soedinglab/MMseqs2/blob/master/LICENSE.md",
+      "latest": "18-8cc5c",
+      "versions": [
+        "18-8cc5c",
+        "17-b804f"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/mmseqs2/18-8cc5c"
+    },
+    {
+      "name": "mob-suite",
+      "software": "MOB-suite",
+      "description": "Software tools for clustering, reconstruction and typing of plasmids from draft assemblies",
+      "website": "https://github.com/phac-nml/mob-suite",
+      "license": "https://github.com/phac-nml/mob-suite/blob/master/LICENSE",
+      "latest": "3.1.9",
+      "versions": [
+        "3.1.9"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/mob-suite/3.1.9"
+    },
+    {
+      "name": "mugsy",
+      "software": "Mugsy",
+      "description": "Multiple whole genome aligner",
+      "website": "http://mugsy.sourceforge.net",
+      "license": "Archived in https://sourceforge.net/projects/mugsy/files/mugsy_x86-64-v1r2.3.tgz",
+      "latest": "1r2.3",
+      "versions": [
+        "1r2.3"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/mugsy/1r2.3"
+    },
+    {
+      "name": "multiqc",
+      "software": "MultiQC",
+      "description": "Aggregate bioinformatics results across many samples into a single report.",
+      "website": "https://github.com/MultiQC/MultiQC",
+      "license": "https://github.com/MultiQC/MultiQC/blob/main/LICENSE",
+      "latest": "1.35",
+      "versions": [
+        "1.35",
+        "1.34",
+        "1.33",
+        "1.31",
+        "1.30",
+        "1.28",
+        "1.27.1",
+        "1.26",
+        "1.25",
+        "1.22.3",
+        "1.22.2",
+        "1.19",
+        "1.18",
+        "1.8",
+        "1.7"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/multiqc/1.35"
+    },
+    {
+      "name": "mummer",
+      "software": "mummer",
+      "description": "MUMmer is a versatile alignment tool for DNA and protein sequences.",
+      "website": "https://github.com/mummer4/mummer",
+      "license": "https://github.com/mummer4/mummer/blob/master/LICENSE.md",
+      "latest": "4.0.1",
+      "versions": [
+        "4.0.1",
+        "4.0.0-RGDv2",
+        "4.0.0-gnuplot",
+        "4.0.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/mummer/4.0.1"
+    },
+    {
+      "name": "mykrobe",
+      "software": "Mykrobe",
+      "description": "Antibiotic resistance prediction in minutes",
+      "website": "https://github.com/Mykrobe-tools/mykrobe",
+      "license": "https://github.com/Mykrobe-tools/mykrobe/blob/master/LICENSE",
+      "latest": "0.13.0",
+      "versions": [
+        "0.13.0-genotyphi-2.1",
+        "0.13.0",
+        "0.12.2",
+        "0.12.1-sonneityping",
+        "0.12.1-genotyphi-2.0",
+        "0.12.1",
+        "0.11.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/mykrobe/0.13.0"
+    },
+    {
+      "name": "myloasm",
+      "software": "myloasm",
+      "description": "A de novo metagenome assembler for long-read sequencing data",
+      "website": "https://github.com/bluenote-1577/myloasm",
+      "license": "https://github.com/bluenote-1577/myloasm/blob/main/LICENSE",
+      "latest": "0.7.0",
+      "versions": [
+        "0.7.0",
+        "0.6.0",
+        "0.5.1",
+        "0.3.0",
+        "0.2.0",
+        "0.1.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/myloasm/0.7.0"
+    },
+    {
+      "name": "nanoplot",
+      "software": "nanoplot",
+      "description": "Plotting suite for Oxford Nanopore sequencing data and alignments",
+      "website": "https://github.com/wdecoster/NanoPlot",
+      "license": "https://github.com/wdecoster/NanoPlot/blob/master/LICENSE",
+      "latest": "1.48.0",
+      "versions": [
+        "1.48.0",
+        "1.47.2",
+        "1.46.2",
+        "1.42.0",
+        "1.41.6",
+        "1.40.0",
+        "1.33.0",
+        "1.32.0",
+        "1.30.1",
+        "1.29.0",
+        "1.27.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/nanoplot/1.48.0"
+    },
+    {
+      "name": "ncbi-amrfinderplus",
+      "software": "NCBI AMRFinderPlus",
+      "description": "NCBI resistance gene detection tool",
+      "website": "https://github.com/ncbi/amr",
+      "license": "",
+      "latest": "3.11.2",
+      "versions": [
+        "4.2.7-2026-10-29.1",
+        "4.2.7-2026-08-07.1",
+        "4.2.7-2026-05-15.1",
+        "4.2.7-2026-03-24.1",
+        "4.2.7-2026-01-21.1",
+        "4.2.5-2025-12-03.1",
+        "4.0.23-2025-07-16.1",
+        "4.0.23-2025-06-03.1",
+        "4.0.22-2025-03-25.1",
+        "4.0.19-2024-12-18.1",
+        "4.0.15-2024-12-18.1",
+        "4.0.3-2024-12-18.1",
+        "4.0.3-2024-10-22.1",
+        "3.12.8-2024-07-22.1",
+        "3.12.8-2024-05-02.2",
+        "3.12.8-2024-01-31.1_2",
+        "3.12.8-2024-01-31.1",
+        "3.11.26-2023-11-15.1",
+        "3.11.20-2023-09-26.1",
+        "3.11.18-2023-08-08.2.2",
+        "3.11.17-2023-07-13.2",
+        "3.11.14-2023-04-17.1",
+        "3.11.11-2023-04-17.1",
+        "3.11.8-2023-02-23.1",
+        "3.11.4-2023-02-23.1",
+        "3.11.2-2023-02-23.1",
+        "3.11.2",
+        "3.10.42",
+        "3.10.36",
+        "3.10.30",
+        "3.10.24",
+        "3.10.20",
+        "3.10.16",
+        "3.10.5",
+        "3.10.1",
+        "3.9.8",
+        "3.9.3",
+        "3.8.28",
+        "3.8.4",
+        "3.1.1b"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/ncbi-amrfinderplus/3.11.2"
+    },
+    {
+      "name": "ncbi-datasets",
+      "software": "NCBI's datasets and dataformat",
+      "description": "Downloads biological sequence data from NCBI",
+      "website": "https://github.com/ncbi/datasets",
+      "license": "https://github.com/ncbi/datasets/blob/master/pkgs/ncbi-datasets-cli/LICENSE.md",
+      "latest": "18.39.0",
+      "versions": [
+        "18.39.0",
+        "18.37.0",
+        "18.36.0",
+        "18.35.0",
+        "18.31.0",
+        "18.25.1",
+        "18.23.0",
+        "18.22.1",
+        "18.18.0",
+        "18.17.1",
+        "18.15.0",
+        "18.13.0",
+        "18.9.0",
+        "18.7.0",
+        "18.5.0",
+        "18.0.2",
+        "16.41.0",
+        "16.38.1",
+        "16.35.0",
+        "16.30.0",
+        "16.22.1",
+        "16.15.0",
+        "16.10.3",
+        "16.8.1",
+        "16.2.0",
+        "15.31.1",
+        "15.27.1",
+        "15.11.0",
+        "15.2.0",
+        "15.1.0",
+        "14.27.0",
+        "14.20.0",
+        "14.13.2",
+        "14.7.0",
+        "14.3.0",
+        "14.0.0",
+        "13.43.2",
+        "13.35.0",
+        "13.31.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/ncbi-datasets/18.39.0"
+    },
+    {
+      "name": "ncbi-table2asn",
+      "software": "NCBI's table2asn",
+      "description": "Converts files of various formats to ASN.1",
+      "website": "https://www.ncbi.nlm.nih.gov/genbank/table2asn/",
+      "license": "unknown",
+      "latest": "1.29.1151",
+      "versions": [
+        "1.29.1151",
+        "1.29.324",
+        "1.28.1094",
+        "1.28.1021",
+        "1.28.943",
+        "1.26.678"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/ncbi-table2asn/1.29.1151"
+    },
+    {
+      "name": "nextdenovo",
+      "software": "NextDenovo",
+      "description": "Fast and accurate de novo assembler for long reads",
+      "website": "https://github.com/Nextomics/NextDenovo",
+      "license": "https://github.com/Nextomics/NextDenovo/blob/master/LICENSE",
+      "latest": "2.5.2",
+      "versions": [
+        "2.5.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/nextdenovo/2.5.2"
+    },
+    {
+      "name": "nextpolish",
+      "software": "NextPolish",
+      "description": "Fast and accurately polish the genome generated by long reads",
+      "website": "https://github.com/Nextomics/NextPolish",
+      "license": "https://github.com/Nextomics/NextPolish/blob/master/LICENSE",
+      "latest": "1.4.1",
+      "versions": [
+        "1.4.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/nextpolish/1.4.1"
+    },
+    {
+      "name": "nextpolish2",
+      "software": "SOFTWARENAME",
+      "description": "Repeat-aware polishing tool for genomes assembled using HiFi long reads",
+      "website": "https://github.com/Nextomics/NextPolish2",
+      "license": "https://github.com/Nextomics/NextPolish2/blob/main/LICENSE",
+      "latest": "0.2.2",
+      "versions": [
+        "0.2.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/nextpolish2/0.2.2"
+    },
+    {
+      "name": "ngmaster",
+      "software": "ngmaster",
+      "description": "In silico multi-antigen sequence typing for Neisseria gonorrhoeae (NG-MAST)",
+      "website": "https://github.com/MDU-PHL/ngmaster",
+      "license": "https://github.com/MDU-PHL/ngmaster/blob/master/LICENSE",
+      "latest": "2.1.0",
+      "versions": [
+        "2.1.0",
+        "1.1.1",
+        "1.0.0",
+        "0.5.8"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/ngmaster/2.1.0"
+    },
+    {
+      "name": "ontime",
+      "software": "ontime",
+      "description": "Filters nanopore reads by time",
+      "website": "https://github.com/mbhall88/ontime",
+      "license": "https://github.com/mbhall88/ontime/blob/main/LICENSE",
+      "latest": "0.3.1",
+      "versions": [
+        "0.3.1",
+        "0.2.3"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/ontime/0.3.1"
+    },
+    {
+      "name": "orthofinder",
+      "software": "OrthoFinder",
+      "description": "Accurate inference of orthologous gene groups made easy",
+      "website": "https://github.com/davidemms/OrthoFinder",
+      "license": "https://github.com/davidemms/OrthoFinder/blob/master/License.md",
+      "latest": "2.17",
+      "versions": [
+        "3.0.1b1",
+        "2.17",
+        "2.5.5"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/orthofinder/2.17"
+    },
+    {
+      "name": "panaroo",
+      "software": "Panaroo",
+      "description": "An updated pipeline for pangenome investigation",
+      "website": "https://github.com/gtonkinhill/panaroo",
+      "license": "https://github.com/gtonkinhill/panaroo/blob/master/LICENSE",
+      "latest": "1.8.0",
+      "versions": [
+        "1.8.0",
+        "1.7.0",
+        "1.6.0",
+        "1.5.2",
+        "1.5.1",
+        "1.5.0",
+        "1.3.4",
+        "1.2.10"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/panaroo/1.8.0"
+    },
+    {
+      "name": "pandas",
+      "software": "pandas",
+      "description": "data analysis and manipulation tool for python",
+      "website": "https://github.com/pandas-dev/pandas",
+      "license": "https://github.com/pandas-dev/pandas?tab=BSD-3-Clause-1-ov-file#readme",
+      "latest": "3.1.0",
+      "versions": [
+        "3.1.0",
+        "3.0.5",
+        "3.0.3",
+        "3.0.2",
+        "3.0.1",
+        "3.0.0",
+        "2.3.3",
+        "2.3.2",
+        "2.3.0",
+        "2.2.3"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/pandas/3.1.0"
+    },
+    {
+      "name": "pango_aliasor",
+      "software": "Pango Aliasor",
+      "description": "Links sublineages to parent pangolin lineages",
+      "website": "https://github.com/corneliusroemer/pango_aliasor",
+      "license": "https://github.com/corneliusroemer/pango_aliasor/blob/main/LICENSE",
+      "latest": "0.3.0",
+      "versions": [
+        "0.3.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/pango_aliasor/0.3.0"
+    },
+    {
+      "name": "pangolin",
+      "software": "pangolin",
+      "description": "Conda environment for Pangolin. Pangolin: Software package for assigning SARS-CoV-2 genome sequences to global lineages.",
+      "website": "https://github.com/cov-lineages/pangolin",
+      "license": "GNU General Public License v3.0",
+      "latest": "4.2",
+      "versions": [
+        "4.4-pdata-1.41",
+        "4.4-pdata-1.40",
+        "4.4-pdata-1.39",
+        "4.4-pdata-1.38",
+        "4.4-pdata-1.37.1",
+        "4.3.4-pdata-1.37",
+        "4.3.4-pdata-1.36",
+        "4.3.3-pdata-1.36",
+        "4.3.1-pdata-1.35",
+        "4.3.1-pdata-1.34",
+        "4.3.1-pdata-1.33",
+        "4.3.1-pdata-1.32",
+        "4.3.1-pdata-1.31",
+        "4.3.1-pdata-1.30",
+        "4.3.1-pdata-1.29",
+        "4.3.1-pdata-1.28.1",
+        "4.3.1-pdata-1.28",
+        "4.3.1-pdata-1.27",
+        "4.3.1-pdata-1.26",
+        "4.3.1-pdata-1.25.1",
+        "4.3.1-pdata-1.24",
+        "4.3.1-pdata-1.23.1-1",
+        "4.3.1-pdata-1.23.1",
+        "4.3.1-pdata-1.23",
+        "4.3.1-pdata-1.22",
+        "4.3-pdata-1.21",
+        "4.3-pdata-1.20",
+        "4.2-pdata-1.19",
+        "4.2",
+        "4.1.3",
+        "4.1.2",
+        "4.1.1",
+        "4.0.6",
+        "4.0.5",
+        "4.0.4",
+        "4.0.3",
+        "4.0.2",
+        "4.0.1",
+        "4.0",
+        "3.1.20-slim",
+        "3.1.20",
+        "3.1.19",
+        "3.1.18",
+        "3.1.17",
+        "3.1.16",
+        "3.1.14",
+        "3.1.11",
+        "3.1.10",
+        "3.1.8",
+        "3.1.7",
+        "3.1.5",
+        "3.1.3",
+        "3.0.5",
+        "2.4.2",
+        "2.4.1",
+        "2.4",
+        "2.3.8",
+        "2.3.6",
+        "2.3.5",
+        "2.3.4",
+        "2.3.3",
+        "2.3.2",
+        "2.3.0",
+        "2.2.2",
+        "2.2.1",
+        "2.1.11",
+        "2.1.10",
+        "2.1.8",
+        "2.1.7",
+        "2.1.6",
+        "2.1.3",
+        "2.1.1",
+        "2.0.5",
+        "2.0.4",
+        "1.1.14"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/pangolin/4.2"
+    },
+    {
+      "name": "panqc",
+      "software": "panqc",
+      "description": "A pan-genome quality control toolkit for evaluating nucleotide redundancy in pan-genome analyses.",
+      "website": "https://github.com/maxgmarin/panqc",
+      "license": "https://github.com/maxgmarin/panqc/blob/main/LICENSE",
+      "latest": "0.4.0",
+      "versions": [
+        "0.4.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/panqc/0.4.0"
+    },
+    {
+      "name": "parallel-perl",
+      "software": "GNU Parallel",
+      "description": "Small basic container with parallel",
+      "website": "https://www.gnu.org/software/parallel",
+      "license": "https://gnu.org/licenses/gpl.html",
+      "latest": "20200722",
+      "versions": [
+        "20200722"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/parallel-perl/20200722"
+    },
+    {
+      "name": "parsnp",
+      "software": "ParSNP",
+      "description": "ParSNP: Rapid core genome multi-alignment.",
+      "website": "https://github.com/marbl/parsnp",
+      "license": "https://github.com/marbl/parsnp/blob/master/LICENSE",
+      "latest": "2.1.6",
+      "versions": [
+        "2.1.6",
+        "2.1.5",
+        "2.1.4",
+        "2.1.2",
+        "2.0.5",
+        "2.0.4",
+        "1.5.6"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/parsnp/2.1.6"
+    },
+    {
+      "name": "pasty",
+      "software": "pasty",
+      "description": "In silico serogrouping of Pseudomonas aeruginosa isolates from genome assemblies",
+      "website": "https://github.com/rpetit3/pasty",
+      "license": "https://github.com/rpetit3/pasty/blob/main/LICENSE",
+      "latest": "2.2.1",
+      "versions": [
+        "2.2.1",
+        "1.0.3",
+        "1.0.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/pasty/2.2.1"
+    },
+    {
+      "name": "pavian",
+      "software": "Pavian",
+      "description": "Interactive analysis of metagenomics data for microbiome studies and pathogen identification.",
+      "website": "https://github.com/fbreitwieser/pavian",
+      "license": "https://github.com/fbreitwieser/pavian/blob/master/DESCRIPTION",
+      "latest": "1.2.1",
+      "versions": [
+        "1.2.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/pavian/1.2.1"
+    },
+    {
+      "name": "pbipa",
+      "software": "IPA",
+      "description": "PacBio Improved Phased Assembler",
+      "website": "https://github.com/PacificBiosciences/pbipa",
+      "license": "https://github.com/PacificBiosciences/pbipa/blob/master/LICENSE.txt",
+      "latest": "1.8.0",
+      "versions": [
+        "1.8.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/pbipa/1.8.0"
+    },
+    {
+      "name": "pbjasmine",
+      "software": "Jasmine",
+      "description": "Jasmine predicts 5-Methylcytosine (5mC) of each CpG site in PacBio HiFi reads",
+      "website": "https://github.com/pacificbiosciences/jasmine/",
+      "license": "https://github.com/PacificBiosciences/jasmine/blob/main/LICENSE",
+      "latest": "26.1.3",
+      "versions": [
+        "26.1.3",
+        "26.1.2",
+        "2.4.0",
+        "2.0.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/pbjasmine/26.1.3"
+    },
+    {
+      "name": "pbmm2",
+      "software": "pbmm2",
+      "description": "A minimap2 SMRT wrapper for PacBio data: native PacBio data in and out.",
+      "website": "https://github.com/PacificBiosciences/pbmm2",
+      "license": "https://github.com/PacificBiosciences/pbmm2/blob/develop/LICENSE",
+      "latest": "26.2.0",
+      "versions": [
+        "26.2.0",
+        "26.1.99",
+        "26.1.0",
+        "1.17.0",
+        "1.16.0",
+        "1.13.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/pbmm2/26.2.0"
+    },
+    {
+      "name": "pbptyper",
+      "software": "pbptyper",
+      "description": "In silico Penicillin Binding Protein (PBP) typer for Streptococcus pneumoniae assemblies",
+      "website": "https://github.com/rpetit3/pbptyper",
+      "license": "https://github.com/rpetit3/pbptyper/blob/main/LICENSE",
+      "latest": "2.0.0",
+      "versions": [
+        "2.0.0",
+        "1.0.4",
+        "1.0.1",
+        "1.0.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/pbptyper/2.0.0"
+    },
+    {
+      "name": "pbsim3",
+      "software": "SoftwareName",
+      "description": "A simulator for all types of Pacific Biosciences (PacBio) and Oxford Nanopore Technologies (ONT) long reads.",
+      "website": "https://github.com/yukiteruono/pbsim3",
+      "license": "https://github.com/yukiteruono/pbsim3/blob/master/COPYING",
+      "latest": "3.0.5",
+      "versions": [
+        "3.0.5"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/pbsim3/3.0.5"
+    },
+    {
+      "name": "pbtk",
+      "software": "pbtk",
+      "description": "PacBio BAM toolkit",
+      "website": "https://github.com/PacificBiosciences/pbtk",
+      "license": "https://github.com/PacificBiosciences/pbtk/blob/main/LICENSE.txt",
+      "latest": "3.5.0",
+      "versions": [
+        "3.5.0",
+        "3.4.0",
+        "3.1.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/pbtk/3.5.0"
+    },
+    {
+      "name": "pcne",
+      "software": "PCNE",
+      "description": "Plasmid Copy Number Estimator",
+      "website": "https://github.com/riccabolla/PCNE",
+      "license": "MIT",
+      "latest": "3.3.1",
+      "versions": [
+        "3.3.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/pcne/3.3.1"
+    },
+    {
+      "name": "phyml",
+      "software": "Phyml",
+      "description": "PhyML estimates maximum likelihood phylogenies from alignments of nucleotide or amino acid sequences.",
+      "website": "https://github.com/stephaneguindon/phyml/",
+      "license": "https://github.com/stephaneguindon/phyml/blob/master/COPYING",
+      "latest": "3.3.20260528",
+      "versions": [
+        "3.3.20260528",
+        "3.3.20250515",
+        "3.3.20250506",
+        "3.3.20220408"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/phyml/3.3.20260528"
+    },
+    {
+      "name": "phytreeviz",
+      "software": "phyTreeViz",
+      "description": "Visualizing phylogenetic trees",
+      "website": "https://github.com/moshi4/phyTreeViz/",
+      "license": "https://github.com/moshi4/phyTreeViz/blob/main/LICENSE",
+      "latest": "0.2.0",
+      "versions": [
+        "0.2.0",
+        "0.1.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/phytreeviz/0.2.0"
+    },
+    {
+      "name": "piggy",
+      "software": "Piggy",
+      "description": "Pipeline for analysing intergenic regions in bacteria",
+      "website": "https://github.com/harry-thorpe/piggy",
+      "license": "https://github.com/harry-thorpe/piggy/blob/master/LICENSE",
+      "latest": "1.5",
+      "versions": [
+        "1.5"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/piggy/1.5"
+    },
+    {
+      "name": "pilon",
+      "software": "pilon",
+      "description": "Automatically improve draft assemblies and find variation among strains",
+      "website": "https://github.com/broadinstitute/pilon",
+      "license": "https://github.com/broadinstitute/pilon/blob/master/LICENSE",
+      "latest": "1.24",
+      "versions": [
+        "1.24",
+        "1.23.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/pilon/1.24"
+    },
+    {
+      "name": "piranha",
+      "software": "piranha",
+      "description": "Poliovirus Investigation Resource Automating Nanopore Haplotype Analysis",
+      "website": "https://github.com/polio-nanopore/piranha",
+      "license": "GNU General Public License v3.0",
+      "latest": "1.6.4",
+      "versions": [
+        "1.6.4",
+        "1.6.2",
+        "1.5.3",
+        "1.4.2",
+        "1.0.4"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/piranha/1.6.4"
+    },
+    {
+      "name": "plasmidfinder",
+      "software": "plasmidfinder",
+      "description": "Identifies plasmids in total or partial sequenced isolates of bacteria.",
+      "website": "https://bitbucket.org/genomicepidemiology/plasmidfinder",
+      "license": "https://bitbucket.org/genomicepidemiology/plasmidfinder/src/master/README.md",
+      "latest": "3.0.3",
+      "versions": [
+        "3.0.3",
+        "3.0.2",
+        "3.0.1",
+        "2.1.6_2025-02-19",
+        "2.1.6_2024-03-07",
+        "2.1.6"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/plasmidfinder/3.0.3"
+    },
+    {
+      "name": "plasmidseeker",
+      "software": "PlasmidSeeker",
+      "description": "A k-mer based program for the identification of known plasmids from bacterial whole genome sequencing reads.",
+      "website": "https://github.com/bioinfo-ut/PlasmidSeeker",
+      "license": "https://github.com/bioinfo-ut/PlasmidSeeker/blob/master/LICENSE",
+      "latest": "1.3",
+      "versions": [
+        "1.3",
+        "1.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/plasmidseeker/1.3"
+    },
+    {
+      "name": "plassembler",
+      "software": "PLASSEMBLER",
+      "description": "Hybrid plasmid assembly",
+      "website": "https://github.com/gbouras13/plassembler",
+      "license": "https://github.com/gbouras13/plassembler/blob/main/LICENSE",
+      "latest": "1.8.5",
+      "versions": [
+        "1.8.5",
+        "1.8.3",
+        "1.8.2",
+        "1.8.1",
+        "1.8.0",
+        "1.6.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/plassembler/1.8.5"
+    },
+    {
+      "name": "pling",
+      "software": "Pling",
+      "description": "Pling is a software workflow for plasmid analysis using rearrangement distances, specifically the Double Cut and Join Indel (DCJ-Indel) distance.",
+      "website": "https://github.com/iqbal-lab-org/pling",
+      "license": "https://github.com/iqbal-lab-org/pling/blob/main/LICENSE",
+      "latest": "3.0.3",
+      "versions": [
+        "3.0.3",
+        "3.0.2",
+        "3.0.1",
+        "2.0.1",
+        "2.0.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/pling/3.0.3"
+    },
+    {
+      "name": "pmga",
+      "software": "pmga",
+      "description": "A command-line version of PMGA (PubMLST Genome Annotator) for serotyping, serotyping and MLST of all Neisseria species and Haemophilus influenzae",
+      "website": "https://github.com/rpetit3/pmga",
+      "license": "https://github.com/rpetit3/pmga/blob/master/LICENSE",
+      "latest": "3.0.2",
+      "versions": [
+        "3.0.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/pmga/3.0.2"
+    },
+    {
+      "name": "pod5",
+      "software": "pod5",
+      "description": "This software provides a Python module for reading and writing POD5 data.",
+      "website": "https://github.com/nanoporetech/pod5-file-format",
+      "license": "https://github.com/nanoporetech/pod5-file-format/blob/master/LICENSE.md",
+      "latest": "0.3.49",
+      "versions": [
+        "0.3.49",
+        "0.3.47",
+        "0.3.44",
+        "0.3.39",
+        "0.3.36",
+        "0.3.34",
+        "0.3.27",
+        "0.3.23"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/pod5/0.3.49"
+    },
+    {
+      "name": "polkapox",
+      "software": "polkapox",
+      "description": "Container used in the PolkaPox pipeline by graph_reconstruct.nf module",
+      "website": "https://github.com/CDCgov/polkapox",
+      "license": "https://github.com/CDCgov/polkapox/blob/master/LICENSE",
+      "latest": "1.0.0-beta",
+      "versions": [
+        "1.0.0-beta"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/polkapox/1.0.0-beta"
+    },
+    {
+      "name": "polypolish",
+      "software": "polypolish",
+      "description": "Polypolish is a tool for polishing genome assemblies with short reads.",
+      "website": "https://github.com/rrwick/Polypolish",
+      "license": "https://github.com/rrwick/Polypolish/blob/main/LICENSE",
+      "latest": "0.7.1",
+      "versions": [
+        "0.7.1-bwa",
+        "0.7.1",
+        "0.6.1-bwa",
+        "0.6.1",
+        "0.6.0-bwa",
+        "0.6.0",
+        "0.5.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/polypolish/0.7.1"
+    },
+    {
+      "name": "poppunk",
+      "software": "PopPUNK",
+      "description": "POPulation Partitioning Using Nucleotide Kmers",
+      "website": "https://github.com/bacpop/PopPUNK",
+      "license": "https://github.com/bacpop/PopPUNK/blob/master/LICENSE",
+      "latest": "2.7.8",
+      "versions": [
+        "2.7.8-x86_64_v3",
+        "2.7.8",
+        "2.7.7",
+        "2.7.6",
+        "2.7.5",
+        "2.6.5",
+        "2.6.3",
+        "2.6.2",
+        "2.6.0",
+        "2.5.0",
+        "2.4.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/poppunk/2.7.8"
+    },
+    {
+      "name": "porechop",
+      "software": "porechop",
+      "description": "The swiss army knife for genome assembly.",
+      "website": "https://github.com/rrwick/Porechop",
+      "license": "https://github.com/rrwick/Porechop/blob/master/LICENSE",
+      "latest": "0.2.4",
+      "versions": [
+        "0.2.4"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/porechop/0.2.4"
+    },
+    {
+      "name": "ppanggolin",
+      "software": "PPanGGOLiN",
+      "description": "Depicting microbial species diversity via a Partitioned PanGenome Graph Of Linked Neighbors",
+      "website": "https://github.com/labgem/PPanGGOLiN",
+      "license": "https://github.com/labgem/PPanGGOLiN/blob/master/LICENSE.txt",
+      "latest": "2.3.2",
+      "versions": [
+        "2.3.2",
+        "2.3.1",
+        "2.3.0",
+        "2.2.6",
+        "2.2.5",
+        "2.2.4",
+        "2.2.1",
+        "2.1.2",
+        "2.0.5",
+        "2.0.3",
+        "1.2.105"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/ppanggolin/2.3.2"
+    },
+    {
+      "name": "primer3",
+      "software": "Primer3",
+      "description": "Primer3 is a widely used open-source tool for designing PCR primers.",
+      "website": "https://github.com/primer3-org/primer3",
+      "license": "https://github.com/primer3-org/primer3/blob/main/LICENSE",
+      "latest": "2.6.1",
+      "versions": [
+        "2.6.1",
+        "2.3.4"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/primer3/2.6.1"
+    },
+    {
+      "name": "prokka",
+      "software": "Prokka",
+      "description": "Automated prokaryotic genome annotation tool",
+      "website": "https://github.com/tseemann/prokka",
+      "license": "https://github.com/tseemann/prokka#licence",
+      "latest": "1.15.6",
+      "versions": [
+        "1.15.6",
+        "1.14.6",
+        "1.14.5",
+        "1.14.0",
+        "1.13"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/prokka/1.15.6"
+    },
+    {
+      "name": "pycirclize",
+      "software": "pyCirclize",
+      "description": "Circular visualization in Python",
+      "website": "https://github.com/moshi4/pyCirclize",
+      "license": "https://github.com/moshi4/pyCirclize/blob/main/LICENSE",
+      "latest": "1.10.1",
+      "versions": [
+        "1.10.1",
+        "1.10.0",
+        "1.9.1",
+        "1.9.0",
+        "1.7.2",
+        "1.7.1",
+        "1.6.0",
+        "1.5.0",
+        "1.2.0",
+        "1.0.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/pycirclize/1.10.1"
+    },
+    {
+      "name": "pyeuk",
+      "software": "PyEuk",
+      "description": "A Tool Suite for Catalogue-Free Multilocus Typing",
+      "website": "https://github.com/veg/pyeuk",
+      "license": "https://github.com/veg/pyeuk/blob/master/LICENSE",
+      "latest": "0.8.1",
+      "versions": [
+        "0.8.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/pyeuk/0.8.1"
+    },
+    {
+      "name": "pygenomeviz",
+      "software": "pyGenomeViz",
+      "description": "genome visualization python package for comparative genomics",
+      "website": "https://moshi4.github.io/pyGenomeViz",
+      "license": "MIT License",
+      "latest": "1.7.0",
+      "versions": [
+        "1.7.0",
+        "1.6.1",
+        "1.5.0",
+        "1.1.0",
+        "0.4.4",
+        "0.4.3",
+        "0.4.2",
+        "0.3.2",
+        "0.2.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/pygenomeviz/1.7.0"
+    },
+    {
+      "name": "pymlst",
+      "software": "pyMLST",
+      "description": "A Python Mlst Local Search Tool",
+      "website": "https://github.com/bvalot/pyMLST",
+      "license": "https://github.com/bvalot/pyMLST/blob/master/LICENSE",
+      "latest": "2.3.2",
+      "versions": [
+        "2.3.2",
+        "2.3.0",
+        "2.2.2",
+        "2.1.6",
+        "2.1.5"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/pymlst/2.3.2"
+    },
+    {
+      "name": "pypolca",
+      "software": "pypolca",
+      "description": "Polishes long reads",
+      "website": "https://github.com/gbouras13/pypolca",
+      "license": "https://github.com/gbouras13/pypolca/blob/main/LICENSE",
+      "latest": "0.5.0",
+      "versions": [
+        "0.5.0",
+        "0.4.0",
+        "0.3.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/pypolca/0.5.0"
+    },
+    {
+      "name": "qualimap",
+      "software": "QualiMap",
+      "description": "the quality control of alignment sequencing data with GUI or CLI",
+      "website": "http://qualimap.conesalab.org/",
+      "license": "https://bitbucket.org/kokonech/qualimap/src/master/LICENSE",
+      "latest": "2.3",
+      "versions": [
+        "2.3"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/qualimap/2.3"
+    },
+    {
+      "name": "quast",
+      "software": "QUAST",
+      "description": "Genome assembly evaluation tool",
+      "website": "https://github.com/ablab/quast",
+      "license": "https://github.com/ablab/quast/blob/master/LICENSE.txt",
+      "latest": "5.3.0",
+      "versions": [
+        "5.3.0-slim",
+        "5.3.0",
+        "5.2.0-slim",
+        "5.2.0",
+        "5.0.2",
+        "5.0.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/quast/5.3.0"
+    },
+    {
+      "name": "quicksnp",
+      "software": "QuickSNP",
+      "description": "This software quickly builds a Neighbor Joining tree using only a SNP distance matrix.",
+      "website": "https://github.com/k-florek/QuickSNP",
+      "license": "https://github.com/k-florek/QuickSNP/blob/main/LICENSE",
+      "latest": "1.0.1",
+      "versions": [
+        "1.0.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/quicksnp/1.0.1"
+    },
+    {
+      "name": "racon",
+      "software": "Racon",
+      "description": "Long read assembly and polishing tools",
+      "website": "https://github.com/lbcb-sci/racon",
+      "license": "https://github.com/lbcb-sci/racon/blob/master/LICENSE",
+      "latest": "1.5.0",
+      "versions": [
+        "1.5.0-minimap2",
+        "1.5.0",
+        "1.4.20",
+        "1.4.3"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/racon/1.5.0"
+    },
+    {
+      "name": "rasusa",
+      "software": "Rasusa",
+      "description": "Randomly subsample sequencing reads to a specified coverage.",
+      "website": "https://github.com/mbhall88/rasusa",
+      "license": "https://github.com/mbhall88/rasusa/blob/master/LICENSE",
+      "latest": "5.1.0",
+      "versions": [
+        "5.1.0",
+        "4.1.0",
+        "4.0.0",
+        "3.0.0",
+        "2.2.2",
+        "2.1.0",
+        "2.0.0",
+        "0.8.0",
+        "0.7.0",
+        "0.6.0",
+        "0.3.0",
+        "0.2.0",
+        "0.1.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/rasusa/5.1.0"
+    },
+    {
+      "name": "raven",
+      "software": "raven",
+      "description": "Raven is a de novo genome assembler for long uncorrected reads.",
+      "website": "https://github.com/lbcb-sci/raven",
+      "license": "https://github.com/lbcb-sci/raven/blob/master/LICENSE",
+      "latest": "1.8.3",
+      "versions": [
+        "1.8.3-noble",
+        "1.8.3",
+        "1.8.1",
+        "1.5.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/raven/1.8.3"
+    },
+    {
+      "name": "raxml",
+      "software": "RAxML",
+      "description": "A tool for Phylogenetic Analysis and Post-Analysis of Large Phylogenies",
+      "website": "https://github.com/stamatak/standard-RAxML",
+      "license": "https://github.com/stamatak/standard-RAxML/blob/v8.2.13/gpl-3.0.txt",
+      "latest": "8.2.13",
+      "versions": [
+        "8.2.13",
+        "8.2.12"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/raxml/8.2.13"
+    },
+    {
+      "name": "raxml-ng",
+      "software": "RAxML Next Generation",
+      "description": "RAxML-NG is a phylogenetic tree inference tool which uses maximum-likelihood (ML) optimality criterion",
+      "website": "https://github.com/amkozlov/raxml-ng",
+      "license": "https://github.com/amkozlov/raxml-ng/blob/master/LICENSE.txt",
+      "latest": "2.0.3",
+      "versions": [
+        "2.0.3",
+        "2.0.2",
+        "2.0.1",
+        "2.0.0",
+        "1.2.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/raxml-ng/2.0.3"
+    },
+    {
+      "name": "rdp",
+      "software": "RDP Classifier",
+      "description": "The RDP Classifier is a naive Bayesian classifier which was developed to provide rapid taxonomic placement based on rRNA sequence data.",
+      "website": "https://github.com/rdpstaff/classifier",
+      "license": "",
+      "latest": "2.14",
+      "versions": [
+        "2.14"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/rdp/2.14"
+    },
+    {
+      "name": "resfinder",
+      "software": "resfinder",
+      "description": "Identifies acquired resistance genes and point mutations in total or partial sequenced isolates of bacteria.",
+      "website": "https://bitbucket.org/genomicepidemiology/resfinder/src/master/",
+      "license": "https://bitbucket.org/genomicepidemiology/resfinder/src/master/README.md",
+      "latest": "4.7.2",
+      "versions": [
+        "4.7.2",
+        "4.6.0",
+        "4.5.0",
+        "4.1.11"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/resfinder/4.7.2"
+    },
+    {
+      "name": "roary",
+      "software": "Roary",
+      "description": "Rapid large-scale prokaryotic pan genome analysis",
+      "website": "https://github.com/sanger-pathogens/Roary",
+      "license": "https://github.com/sanger-pathogens/Roary/blob/master/GPL-LICENSE",
+      "latest": "3.13.0",
+      "versions": [
+        "3.13.0",
+        "3.12.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/roary/3.13.0"
+    },
+    {
+      "name": "salmid",
+      "software": "SalmID",
+      "description": "Rapid confirmation of Salmonella spp. and subspp. from sequence data",
+      "website": "https://github.com/hcdenbakker/SalmID",
+      "license": "https://github.com/hcdenbakker/SalmID/blob/master/LICENSE",
+      "latest": "0.1.23",
+      "versions": [
+        "0.1.23"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/salmid/0.1.23"
+    },
+    {
+      "name": "samclip",
+      "software": "samclip",
+      "description": "Samclip: filter SAM file for soft and hard clipped alignments",
+      "website": "https://github.com/tseemann/samclip",
+      "license": "https://github.com/tseemann/samclip/blob/master/LICENSE",
+      "latest": "0.4.0",
+      "versions": [
+        "0.4.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/samclip/0.4.0"
+    },
+    {
+      "name": "samtools",
+      "software": "samtools",
+      "description": "Tools (written in C using htslib) for manipulating next-generation sequencing data",
+      "website": "https://github.com/samtools/samtools",
+      "license": "https://github.com/samtools/samtools/blob/develop/LICENSE",
+      "latest": "1.24",
+      "versions": [
+        "1.24",
+        "1.23.1",
+        "1.23",
+        "1.22.1",
+        "1.22",
+        "1.21",
+        "1.20.c",
+        "1.20",
+        "1.19",
+        "1.18",
+        "1.17-2023-06",
+        "1.17",
+        "1.16.1",
+        "1.16",
+        "1.15",
+        "1.14",
+        "1.13",
+        "1.12",
+        "1.11",
+        "1.10",
+        "1.9"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/samtools/1.24"
+    },
+    {
+      "name": "seqfu",
+      "software": "SeqFu",
+      "description": "A general-purpose program to manipulate and parse information from FASTA/FASTQ files, supporting gzipped input files.",
+      "website": "https://github.com/telatin/seqfu2",
+      "license": "",
+      "latest": "1.29.0",
+      "versions": [
+        "1.29.0",
+        "1.27.1",
+        "1.25.1",
+        "1.23.0",
+        "1.22.3",
+        "1.20.3"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/seqfu/1.29.0"
+    },
+    {
+      "name": "seqkit",
+      "software": "SeqKit",
+      "description": "SeqKit - a cross-platform and ultrafast toolkit for FASTA/Q file manipulation",
+      "website": "https://github.com/shenwei356/seqkit",
+      "license": "https://github.com/shenwei356/seqkit/blob/master/LICENSE",
+      "latest": "2.14.0",
+      "versions": [
+        "2.14.0",
+        "2.13.0",
+        "2.12.0",
+        "2.10.1",
+        "2.10.0",
+        "2.9.0",
+        "2.8.2",
+        "2.8.1",
+        "2.8.0",
+        "2.7.0",
+        "2.6.1",
+        "2.3.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/seqkit/2.14.0"
+    },
+    {
+      "name": "seqsender",
+      "software": "SeqSender",
+      "description": "Python program that automates the process of generating submission files and batch uploading to NCBI archives and GISAID databases",
+      "website": "https://github.com/CDCgov/seqsender",
+      "license": "https://github.com/CDCgov/seqsender/blob/master/LICENSE",
+      "latest": "1.3.93",
+      "versions": [
+        "1.3.93",
+        "1.3.9",
+        "1.3.6",
+        "1.3.4",
+        "1.3.3"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/seqsender/1.3.93"
+    },
+    {
+      "name": "seqsero",
+      "software": "SeqSero",
+      "description": "Pipeline for Salmonella serotype determination from reads or assemblies",
+      "website": "https://github.com/denglab/SeqSero",
+      "license": "https://github.com/denglab/SeqSero/blob/master/LICENSE",
+      "latest": "1.0.1",
+      "versions": [
+        "1.0.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/seqsero/1.0.1"
+    },
+    {
+      "name": "seqsero2",
+      "software": "SeqSero2",
+      "description": "Salmonella serotyping from genome sequencing data",
+      "website": "https://github.com/denglab/SeqSero2",
+      "license": "https://github.com/denglab/SeqSero2/blob/master/LICENSE",
+      "latest": "1.3.2",
+      "versions": [
+        "1.3.2",
+        "1.3.1-micromamba",
+        "1.3.1",
+        "1.2.1",
+        "1.1.1",
+        "1.1.0",
+        "1.0.2",
+        "1.0.0",
+        "0.1.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/seqsero2/1.3.2"
+    },
+    {
+      "name": "seqsero2s",
+      "software": "SeqSero2S",
+      "description": "Salmonella serotyping from genome sequencing data",
+      "website": "https://github.com/LSTUGA/SeqSero2S/",
+      "license": "https://github.com/LSTUGA/SeqSero2S/blob/main/LICENSE",
+      "latest": "1.1.4",
+      "versions": [
+        "1.1.4"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/seqsero2s/1.1.4"
+    },
+    {
+      "name": "seqtk",
+      "software": "seqtk",
+      "description": "Toolkit for processing sequences in FASTA/Q formats",
+      "website": "https://github.com/lh3/seqtk",
+      "license": "https://github.com/lh3/seqtk/blob/master/LICENSE",
+      "latest": "1.5",
+      "versions": [
+        "1.5",
+        "1.4",
+        "1.3"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/seqtk/1.5"
+    },
+    {
+      "name": "seqyclean",
+      "software": "seqyclean",
+      "description": "Trims and cleans fastq files",
+      "website": "https://github.com/ibest/seqyclean",
+      "license": "https://github.com/ibest/seqyclean/blob/master/LICENSE",
+      "latest": "1.10.09",
+      "versions": [
+        "1.10.09"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/seqyclean/1.10.09"
+    },
+    {
+      "name": "seroba",
+      "software": "SeroBA",
+      "description": "k-mer based Pipeline to identify the Serotype from Illumina NGS reads",
+      "website": "https://github.com/GlobalPneumoSeq/seroba",
+      "license": "https://github.com/GlobalPneumoSeq/seroba/blob/master/LICENSE",
+      "latest": "2.0.6",
+      "versions": [
+        "2.0.6",
+        "2.0.5",
+        "1.0.2",
+        "1.0.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/seroba/2.0.6"
+    },
+    {
+      "name": "serotypefinder",
+      "software": "SerotypeFinder",
+      "description": "Tool for identifying the serotype of E. coli from reads or assemblies",
+      "website": "https://bitbucket.org/genomicepidemiology/serotypefinder/src/master/",
+      "license": "https://bitbucket.org/genomicepidemiology/serotypefinder/src/master/",
+      "latest": "2.0.2",
+      "versions": [
+        "2.0.2",
+        "2.0.1",
+        "1.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/serotypefinder/2.0.2"
+    },
+    {
+      "name": "shigapass",
+      "software": "ShigaPass",
+      "description": "In silico tool used to predict Shigella serotypes and to differentiate between Shigella, EIEC (Enteroinvasive E. coli), and non Shigella/EIEC using assembled whole genomes.",
+      "website": "https://github.com/imanyass/ShigaPass/",
+      "license": "https://github.com/imanyass/ShigaPass/blob/main/LICENSE",
+      "latest": "1.5.0",
+      "versions": [
+        "1.5.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/shigapass/1.5.0"
+    },
+    {
+      "name": "shigatyper",
+      "software": "shigatyper",
+      "description": "Determine Shigella serotype using Illumina (single or paired-end) or Oxford Nanopore reads!",
+      "website": "https://github.com/CFSAN-Biostatistics/shigatyper",
+      "license": "https://github.com/CFSAN-Biostatistics/shigatyper/blob/master/LICENSE",
+      "latest": "2.0.5",
+      "versions": [
+        "2.0.5",
+        "2.0.4",
+        "2.0.3",
+        "2.0.2",
+        "2.0.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/shigatyper/2.0.5"
+    },
+    {
+      "name": "shigeifinder",
+      "software": "ShigEiFinder",
+      "description": "Cluster informed Shigella and EIEC serotyping tool from Illumina reads and assemblies",
+      "website": "https://github.com/LanLab/ShigEiFinder",
+      "license": "https://github.com/LanLab/ShigEiFinder/blob/main/LICENSE",
+      "latest": "1.3.5",
+      "versions": [
+        "1.3.5",
+        "1.3.3",
+        "1.3.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/shigeifinder/1.3.5"
+    },
+    {
+      "name": "shovill",
+      "software": "Shovill",
+      "description": "faster than SPAdes de novo DBG genome assembler (with assembler options!)",
+      "website": "https://github.com/tseemann/shovill",
+      "license": "",
+      "latest": "1.4.2",
+      "versions": [
+        "1.4.2",
+        "1.1.0",
+        "1.0.4"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/shovill/1.4.2"
+    },
+    {
+      "name": "shovill-se",
+      "software": "Shovill-SE",
+      "description": "faster than SPAdes de novo DBG genome assembler for single-end reads",
+      "website": "https://github.com/rpetit3/shovill",
+      "license": "",
+      "latest": "1.1.0",
+      "versions": [
+        "1.1.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/shovill-se/1.1.0"
+    },
+    {
+      "name": "simplot-cl",
+      "software": "simplot-cl",
+      "description": "A Command-Line Similarity Plot Generator",
+      "website": "https://github.com/hodcroftlab/simplot-cl/",
+      "license": "https://github.com/hodcroftlab/simplot-cl/blob/main/LICENSE.txt",
+      "latest": "1.0.4",
+      "versions": [
+        "1.0.4",
+        "1.0.3"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/simplot-cl/1.0.4"
+    },
+    {
+      "name": "sistr",
+      "software": "SISTR",
+      "description": "Salmonella In Silico Typing Resource (SISTR)",
+      "website": "https://github.com/peterk87/sistr_cmd",
+      "license": "https://github.com/peterk87/sistr_cmd/blob/master/LICENSE",
+      "latest": "1.1.3",
+      "versions": [
+        "1.1.3",
+        "1.1.2",
+        "1.1.1",
+        "1.0.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/sistr/1.1.3"
+    },
+    {
+      "name": "ska",
+      "software": "SKA",
+      "description": "Split Kmer Analysis Toolkit",
+      "website": "https://github.com/simonrharris/SKA",
+      "license": "https://github.com/simonrharris/SKA/blob/master/LICENSE",
+      "latest": "1.0",
+      "versions": [
+        "1.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/ska/1.0"
+    },
+    {
+      "name": "ska2",
+      "software": "SKA2",
+      "description": "A reimplementation of the SKA package in the rust language",
+      "website": "https://github.com/bacpop/ska.rust",
+      "license": "https://github.com/bacpop/ska.rust/blob/master/LICENSE",
+      "latest": "0.5.1",
+      "versions": [
+        "0.5.1",
+        "0.5.0",
+        "0.4.1",
+        "0.4.0",
+        "0.3.10",
+        "0.3.7",
+        "0.3.6"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/ska2/0.5.1"
+    },
+    {
+      "name": "skani",
+      "software": "skani",
+      "description": "skani is a program for calculating average nucleotide identity (ANI) from DNA sequences (contigs/MAGs/genomes) for ANI > ~80%.",
+      "website": "https://github.com/bluenote-1577/skani",
+      "license": "https://github.com/bluenote-1577/skani/blob/main/LICENSE",
+      "latest": "0.4.0",
+      "versions": [
+        "0.4.0",
+        "0.3.2",
+        "0.3.1",
+        "0.3.0",
+        "0.2.2",
+        "0.2.1",
+        "0.2.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/skani/0.4.0"
+    },
+    {
+      "name": "skesa",
+      "software": "SKESA",
+      "description": "Strategic Kmer Extension for Scrupulous Assemblies",
+      "website": "https://github.com/ncbi/SKESA",
+      "license": "",
+      "latest": "2.4.0",
+      "versions": [
+        "skesa.2.4.0_saute.1.3.0_2",
+        "2.4.0",
+        "2.3.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/skesa/2.4.0"
+    },
+    {
+      "name": "smalt",
+      "software": "Smalt",
+      "description": "SMALT aligns DNA sequencing reads with a reference genome.",
+      "website": "https://www.sanger.ac.uk/tool/smalt-0/",
+      "license": "https://www.sanger.ac.uk/tool/smalt-0/",
+      "latest": "0.7.6",
+      "versions": [
+        "0.7.6"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/smalt/0.7.6"
+    },
+    {
+      "name": "snippy",
+      "software": "Snippy",
+      "description": "Rapid haploid variant calling and core genome alignment",
+      "website": "https://github.com/tseemann/snippy",
+      "license": "https://github.com/tseemann/snippy/blob/master/LICENSE",
+      "latest": "4.6.0",
+      "versions": [
+        "4.6.0_SC2",
+        "4.6.0",
+        "4.5.1",
+        "4.4.5"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/snippy/4.6.0"
+    },
+    {
+      "name": "snp-dists",
+      "software": "snp-dists",
+      "description": "Convert a FASTA alignment to SNP distance matrix",
+      "website": "https://github.com/tseemann/snp-dists",
+      "license": "https://github.com/tseemann/snp-dists/blob/master/LICENSE",
+      "latest": "1.2.0",
+      "versions": [
+        "1.2.0",
+        "0.8.2",
+        "0.6.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/snp-dists/1.2.0"
+    },
+    {
+      "name": "snp-sites",
+      "software": "snp-sites",
+      "description": "Finds SNP sites from a multi-FASTA alignment files",
+      "website": "https://github.com/sanger-pathogens/snp-sites",
+      "license": "https://github.com/sanger-pathogens/snp-sites/blob/master/LICENSE",
+      "latest": "2.5.1",
+      "versions": [
+        "2.5.1-2601",
+        "2.5.1",
+        "2.3.3"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/snp-sites/2.5.1"
+    },
+    {
+      "name": "snpeff",
+      "software": "SnpEff & SnpSift",
+      "description": "",
+      "website": "https://pcingola.github.io/SnpEff",
+      "license": "https://github.com/pcingola/SnpEff/blob/master/LICENSE.md",
+      "latest": "5.1",
+      "versions": [
+        "5.4c",
+        "5.2f",
+        "5.2a",
+        "5.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/snpeff/5.1"
+    },
+    {
+      "name": "snvphyl-tools",
+      "software": "SNVPhyl-tools",
+      "description": "The SNVPhyl-tools are for a pipeline for identifying Single Nucleotide Variants (SNV) within a collection of microbial genomes and constructing a phylogenetic tree.",
+      "website": "https://github.com/phac-nml/snvphyl-tools",
+      "license": "https://github.com/phac-nml/snvphyl-tools/blob/master/LICENSE",
+      "latest": "1.8.2",
+      "versions": [
+        "1.8.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/snvphyl-tools/1.8.2"
+    },
+    {
+      "name": "spades",
+      "software": "SPAdes",
+      "description": "de novo DBG genome assembler",
+      "website": "https://github.com/ablab/spades",
+      "license": "https://github.com/ablab/spades/blob/main/LICENSE",
+      "latest": "4.3.0",
+      "versions": [
+        "4.3.0",
+        "4.2.0",
+        "4.1.0",
+        "4.0.0",
+        "3.15.5",
+        "3.15.4",
+        "3.15.3",
+        "3.15.2",
+        "3.15.1",
+        "3.15.0",
+        "3.14.1",
+        "3.14.0",
+        "3.13.0",
+        "3.12.0",
+        "3.8.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/spades/4.3.0"
+    },
+    {
+      "name": "spestimator",
+      "software": "Spestimator",
+      "description": "Uses 16S to identify a range of possible species.",
+      "website": "https://github.com/erinyoung/Spestimator",
+      "license": "https://github.com/erinyoung/Spestimator/blob/main/LICENSE",
+      "latest": "0.3.0.237",
+      "versions": [
+        "0.3.0.237",
+        "0.3.0.236",
+        "0.3.0.235",
+        "0.3.0.234",
+        "0.3.0.233",
+        "0.1.0.232"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/spestimator/0.3.0.237"
+    },
+    {
+      "name": "sratoolkit",
+      "software": "SRA Toolkit",
+      "description": "Collection of tools and libraries for using data in the INSDC Sequence Read Archives",
+      "website": "https://github.com/ncbi/sra-tools",
+      "license": "https://github.com/ncbi/sra-tools/blob/master/LICENSE",
+      "latest": "3.4.1",
+      "versions": [
+        "3.4.1",
+        "3.3.0",
+        "3.2.1",
+        "3.2.0",
+        "3.0.7",
+        "2.9.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/sratoolkit/3.4.1"
+    },
+    {
+      "name": "srst2",
+      "software": "SRST2",
+      "description": "Short Read Sequence Typing for Bacterial Pathogens",
+      "website": "https://github.com/katholt/srst2",
+      "license": "https://github.com/katholt/srst2/blob/master/LICENSE.txt",
+      "latest": "0.2.0",
+      "versions": [
+        "0.2.0-vibrio-230224",
+        "0.2.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/srst2/0.2.0"
+    },
+    {
+      "name": "staphscan",
+      "software": "StaphSCAN",
+      "description": "A genome-based tool for Surveillance through Comprehensive Analysis and staNdardized reporting of Staphylococcus aureus.",
+      "website": "https://github.com/riccabolla/StaphSCAN",
+      "license": "https://github.com/riccabolla/StaphSCAN/blob/main/LICENSE",
+      "latest": "0.4.1",
+      "versions": [
+        "0.4.1",
+        "0.4.0",
+        "0.3.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/staphscan/0.4.1"
+    },
+    {
+      "name": "staramr",
+      "software": "staramr",
+      "description": "staramr scans bacterial genome contigs for AMR genes and plasmids",
+      "website": "https://github.com/phac-nml/staramr",
+      "license": "https://github.com/phac-nml/staramr/blob/master/LICENSE",
+      "latest": "0.12.3",
+      "versions": [
+        "0.12.3",
+        "0.12.2",
+        "0.12.1",
+        "0.11.1",
+        "0.11.0",
+        "0.10.0",
+        "0.8.0",
+        "0.7.1",
+        "0.5.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/staramr/0.12.3"
+    },
+    {
+      "name": "stxtyper",
+      "software": "stxtyper",
+      "description": "Search for Shiga toxin genes within bacterial genome assemblies",
+      "website": "https://github.com/ncbi/stxtyper",
+      "license": "https://github.com/ncbi/stxtyper/blob/main/LICENSE",
+      "latest": "1.0.45",
+      "versions": [
+        "1.0.45",
+        "1.0.42",
+        "1.0.40",
+        "1.0.31",
+        "1.0.27",
+        "1.0.24"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/stxtyper/1.0.45"
+    },
+    {
+      "name": "sylph",
+      "software": "sylph",
+      "description": "sylph is a program that can perform ultrafast (1) ANI querying or (2) metagenomic profiling for metagenomic shotgun samples.",
+      "website": "https://github.com/bluenote-1577/sylph",
+      "license": "https://github.com/bluenote-1577/sylph/blob/main/LICENSE",
+      "latest": "1.0.0",
+      "versions": [
+        "1.0.0",
+        "0.9.0",
+        "0.8.1",
+        "0.8.0",
+        "0.6.1",
+        "0.6.0",
+        "0.5.1",
+        "0.4.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/sylph/1.0.0"
+    },
+    {
+      "name": "tbprofiler",
+      "software": "tbprofiler",
+      "description": "The pipeline aligns reads to the H37Rv reference using bowtie2, BWA or minimap2 and then calls variants using bcftools. These variants are then compared to a drug-resistance database.",
+      "website": "https://github.com/jodyphelan/TBProfiler/",
+      "license": "https://github.com/jodyphelan/TBProfiler/blob/master/LICENSE",
+      "latest": "6.7.0",
+      "versions": [
+        "6.7.0",
+        "6.6.6",
+        "6.6.5",
+        "6.6.3",
+        "6.6.2",
+        "6.4.1",
+        "6.4.0",
+        "6.3.0",
+        "6.2.1",
+        "6.2.0",
+        "5.0.1",
+        "4.4.2",
+        "4.4.0",
+        "4.3.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/tbprofiler/6.7.0"
+    },
+    {
+      "name": "tgsfilter",
+      "software": "TGSFilter",
+      "description": "An ultra-fast and efficient tool for long reads filtering and trimming",
+      "website": "https://github.com/HuiyangYu/TGSFilter",
+      "license": "https://github.com/HuiyangYu/TGSFilter/blob/main/LICENSE",
+      "latest": "1.11",
+      "versions": [
+        "1.11"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/tgsfilter/1.11"
+    },
+    {
+      "name": "tiptoft",
+      "software": "tiptoft",
+      "description": "Predict plasmids from uncorrected long read data",
+      "website": "https://github.com/andrewjpage/tiptoft",
+      "license": "https://github.com/andrewjpage/tiptoft/blob/master/LICENSE",
+      "latest": "1.0.2",
+      "versions": [
+        "1.0.2-26",
+        "1.0.2",
+        "1.0.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/tiptoft/1.0.2"
+    },
+    {
+      "name": "tostadas",
+      "software": "tostadas",
+      "description": "Image for the TOSTADAS: Toolkit for Open Sequence Triage, Annotation and DAtabase Submission pipeline",
+      "website": "https://github.com/CDCgov/tostadas",
+      "license": "https://github.com/CDCgov/tostadas/LICENSE",
+      "latest": "4.0.0",
+      "versions": [
+        "4.0.0",
+        "3.1.0",
+        "0.2.0-beta"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/tostadas/4.0.0"
+    },
+    {
+      "name": "toulligqc",
+      "software": "ToulligQC",
+      "description": "QC analyses of Oxford Nanopore runs",
+      "website": "https://github.com/GenomiqueENS/toulligQC",
+      "license": "https://github.com/GenomiqueENS/toulligQC/blob/master/LICENSE.txt",
+      "latest": "2.9.1",
+      "versions": [
+        "2.9.1",
+        "2.8.4",
+        "2.7.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/toulligqc/2.9.1"
+    },
+    {
+      "name": "transcluster",
+      "software": "transcluster R package",
+      "description": "Infer transmission clusters from SNP and timing data",
+      "website": "https://github.com/JamesStimson/transcluster",
+      "license": "https://github.com/JamesStimson/transcluster/blob/master/DESCRIPTION",
+      "latest": "77f4909",
+      "versions": [
+        "77f4909"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/transcluster/77f4909"
+    },
+    {
+      "name": "treemmer",
+      "software": "Treemmer",
+      "description": "Python tool to reduce size and redundancy of phylogenetic datasets",
+      "website": "https://github.com/fmenardo/Treemmer",
+      "license": "https://github.com/fmenardo/Treemmer/blob/master/COPYING",
+      "latest": "0.3",
+      "versions": [
+        "0.3"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/treemmer/0.3"
+    },
+    {
+      "name": "trimal",
+      "software": "TrimAl",
+      "description": "trimAl is a tool for the automated removal of spurious sequences or poorly aligned regions from a multiple sequence alignment.",
+      "website": "https://github.com/inab/trimal",
+      "license": "https://github.com/inab/trimal/blob/trimAl/LICENSE",
+      "latest": "1.5.1",
+      "versions": [
+        "1.5.1",
+        "1.5.0",
+        "1.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/trimal/1.5.1"
+    },
+    {
+      "name": "trimmomatic",
+      "software": "Trimmomatic",
+      "description": "Trimmomatic: A flexible read trimming tool for Illumina NGS data",
+      "website": "https://github.com/usadellab/Trimmomatic",
+      "license": "https://github.com/usadellab/Trimmomatic/blob/main/distSrc/LICENSE",
+      "latest": "0.41",
+      "versions": [
+        "0.41",
+        "0.40",
+        "0.39",
+        "0.38"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/trimmomatic/0.41"
+    },
+    {
+      "name": "trycycler",
+      "software": "Trycycler",
+      "description": "A tool for generating consensus long-read assemblies for bacterial genomes",
+      "website": "https://github.com/rrwick/Trycycler",
+      "license": "https://github.com/rrwick/Trycycler/blob/master/LICENSE",
+      "latest": "0.5.6",
+      "versions": [
+        "0.5.6",
+        "0.5.5",
+        "0.5.4",
+        "0.5.3",
+        "0.5.0",
+        "0.3.3",
+        "0.3.2",
+        "0.3.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/trycycler/0.5.6"
+    },
+    {
+      "name": "unicycler",
+      "software": "Unicycler",
+      "description": "Unicycler is an assembly pipeline for bacterial genomes.",
+      "website": "https://github.com/rrwick/Unicycler",
+      "license": "https://github.com/rrwick/Unicycler/blob/main/LICENSE",
+      "latest": "0.5.1",
+      "versions": [
+        "0.5.1",
+        "0.5.0",
+        "0.4.9",
+        "0.4.8",
+        "0.4.7"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/unicycler/0.5.1"
+    },
+    {
+      "name": "usher",
+      "software": "UShER",
+      "description": "Ultrafast Sample Placement on Existing Trees.",
+      "website": "https://github.com/yatisht/usher",
+      "license": "https://github.com/yatisht/usher/blob/master/LICENSE",
+      "latest": "0.6.6",
+      "versions": [
+        "0.6.6",
+        "0.6.3"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/usher/0.6.6"
+    },
+    {
+      "name": "vadr",
+      "software": "VADR",
+      "description": "Classification and annotation of viral sequences based on RefSeq annotation",
+      "website": "https://github.com/NLM-DIR/vadr",
+      "license": "https://github.com/NLM-DIR/vadr/blob/master/LICENSE",
+      "latest": "1.7.2",
+      "versions": [
+        "1.7.2-slim",
+        "1.7.2",
+        "1.7-slim",
+        "1.7-sarscov2",
+        "1.7-rsv",
+        "1.7-mpxv",
+        "1.7-mev",
+        "1.7-hav",
+        "1.7-flu",
+        "1.7",
+        "1.6.4-sarscov2",
+        "1.6.4-rsv",
+        "1.6.4-mpxv",
+        "1.6.4-mev",
+        "1.6.4-hav",
+        "1.6.4-flu",
+        "1.6.4-2505",
+        "1.6.4",
+        "1.6.3-hav-flu2",
+        "1.6.3-hav",
+        "1.6.3",
+        "1.5.1",
+        "1.5",
+        "1.4.2",
+        "1.4.1",
+        "1.4",
+        "1.3",
+        "1.2.1",
+        "1.2",
+        "1.1.3",
+        "1.1.2",
+        "1.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/vadr/1.7.2"
+    },
+    {
+      "name": "verkko",
+      "software": "verkko",
+      "description": "Verkko is a hybrid genome assembly pipeline developed for telomere-to-telomere assembly of PacBio HiFi or Oxford Nanopore Duplex and Oxford Nanopore simplex reads.",
+      "website": "https://github.com/marbl/verkko",
+      "license": "https://github.com/marbl/verkko/blob/master/README.licenses",
+      "latest": "2.3.2",
+      "versions": [
+        "2.3.2",
+        "2.3",
+        "2.2.1",
+        "2.2",
+        "2.1",
+        "2.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/verkko/2.3.2"
+    },
+    {
+      "name": "vibrant",
+      "software": "VIBRANT",
+      "description": "a tool for automated recovery and annotation of bacterial and archaeal viruses, determination of genome completeness, and characterization of viral community function from metagenomic assemblies",
+      "website": "https://github.com/AnantharamanLab/VIBRANT",
+      "license": "https://github.com/AnantharamanLab/VIBRANT/blob/master/LICENSE",
+      "latest": "1.2.1",
+      "versions": [
+        "1.2.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/vibrant/1.2.1"
+    },
+    {
+      "name": "vigor4",
+      "software": "VIGOR4",
+      "description": "VIGOR - Viral Genome ORF Reader",
+      "website": "https://github.com/JCVenterInstitute/VIGOR4",
+      "license": "",
+      "latest": "4.1.20200702",
+      "versions": [
+        "4.1.20200702",
+        "4.1.20190131"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/vigor4/4.1.20200702"
+    },
+    {
+      "name": "viridian",
+      "software": "viridian",
+      "description": "Ultra-careful amplicon-aware viral assembly for tiled amplicon schemes.",
+      "website": "https://github.com/iqbal-lab-org/viridian",
+      "license": "https://github.com/iqbal-lab-org/viridian/blob/master/LICENSE",
+      "latest": "1.5.1",
+      "versions": [
+        "1.5.1",
+        "1.4.0",
+        "1.3.0",
+        "1.2.2"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/viridian/1.5.1"
+    },
+    {
+      "name": "virsorter2",
+      "software": "virsorter2",
+      "description": "VirSorter2 applies a multi-classifier, expert-guided approach to detect diverse DNA and RNA virus genomes.",
+      "website": "https://github.com/jiarong/VirSorter2",
+      "license": "https://github.com/jiarong/VirSorter2/blob/master/LICENSE",
+      "latest": "2.2.4",
+      "versions": [
+        "2.2.4",
+        "2.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/virsorter2/2.2.4"
+    },
+    {
+      "name": "virulencefinder",
+      "software": "VirulenceFinder",
+      "description": "Tool for identifying the virulence genes in E. coli, Enterococcus, Staphylococcus aureus, & Listeria from reads or assemblies",
+      "website": "https://bitbucket.org/genomicepidemiology/virulencefinder",
+      "license": "https://bitbucket.org/genomicepidemiology/virulencefinder/src/master/",
+      "latest": "3.2.1",
+      "versions": [
+        "3.2.1",
+        "3.2.0",
+        "3.1.0",
+        "3.0.0",
+        "2.0.4"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/virulencefinder/3.2.1"
+    },
+    {
+      "name": "wtdbg2",
+      "software": "wtdbg2",
+      "description": "A fuzzy Bruijn graph approach to long noisy reads assembly",
+      "website": "https://github.com/ruanjue/wtdbg2",
+      "license": "https://github.com/ruanjue/wtdbg2/blob/master/LICENSE.txt",
+      "latest": "2.5",
+      "versions": [
+        "2.5-noble",
+        "2.5"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/wtdbg2/2.5"
+    }
+  ]
+}

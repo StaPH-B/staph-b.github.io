@@ -1,0 +1,75 @@
+/* ==========================================================================
+   Content Cards Component
+   ========================================================================== */
+
+.content-section {
+  padding: var(--space-2xl) 0;
+  background: var(--color-bg-primary);
+}
+
+.content-items {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+.content-item {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.content-card-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.content-card-text h3 {
+  font-size: 2rem;
+  margin: 0 0 1rem;
+  color: var(--color-text-primary);
+}
+
+.content-card-text p {
+  font-size: 1.125rem;
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+  margin: 0;
+}
+
+.content-image {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .content-item {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .content-item-reverse {
+    direction: ltr;
+  }
+}
+
+@media (max-width: 768px) {
+  .content-items {
+    gap: 3rem;
+  }
+  
+  .content-card-text h3 {
+    font-size: 1.5rem;
+  }
+  
+  .content-card-text p {
+    font-size: 1rem;
+  }
+}
+

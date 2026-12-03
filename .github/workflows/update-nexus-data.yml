@@ -1,0 +1,97 @@
+name: Update Nexus data
+
+# Regenerates the Nexus search lists that come from outside this repo:
+#   - app/data/containers.json      <- https://github.com/StaPH-B/docker-builds
+#   - content/trainings/trainings.csv <- APHL AMD Trainings Directory (Airtable shared view)
+#   - content/pipelines/piplines.csv  <- pipeline URLs in sources/pipelines.csv, scraped
+# Commits only when something changed, then redeploys the site.
+
+on:
+  schedule:
+    - cron: '0 6 * * *'   # daily, 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update-nexus-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      AIRTABLE_TOKEN: ${{ secrets.AIRTABLE_TOKEN }}
+      AIRTABLE_TABLE: ${{ vars.AIRTABLE_TABLE }}
+      AIRTABLE_VIEW: ${{ vars.AIRTABLE_VIEW }}
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+      sha: ${{ steps.commit.outputs.sha }}
+    steps:
+      - name: Checkout site
+        uses: actions/checkout@v4
+
+      - name: Checkout StaPH-B/docker-builds
+        uses: actions/checkout@v4
+        with:
+          repository: StaPH-B/docker-builds
+          path: .docker-builds
+          sparse-checkout: build-files
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Update containers list
+        run: node scripts/update-containers.mjs .docker-builds
+
+      # Scrapes each URL in sources/pipelines.csv (GitHub API for GitHub repos).
+      # A URL that fails keeps its previous row.
+      - name: Update pipelines list
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/update-pipelines.mjs
+
+      # Reads the public Airtable shared view with headless Chromium. If you're
+      # later given API access, set the AIRTABLE_TOKEN secret and AIRTABLE_TABLE
+      # variable and the script uses the official API instead.
+      - name: Install Playwright for the Airtable shared view
+        if: env.AIRTABLE_TOKEN == '' || env.AIRTABLE_TABLE == ''
+        run: |
+          npm install --prefix .tools playwright@1.63.0 --no-audit --no-fund
+          npx --prefix .tools playwright install --with-deps chromium
+
+      # If Airtable changes its page and scraping breaks, keep the last good
+      # trainings list and still ship the containers update (the step shows as failed).
+      - name: Update trainings list
+        continue-on-error: true
+        run: node scripts/update-trainings.mjs
+
+      - name: Commit changes
+        id: commit
+        run: |
+          git add app/data/containers.json content/trainings/trainings.csv content/pipelines/piplines.csv
+          if git diff --cached --quiet; then
+            echo "No data changes"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "chore: update Nexus data"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  # Pushes made with GITHUB_TOKEN don't trigger other workflows, so deploy here.
+  deploy:
+    needs: update
+    if: needs.update.outputs.changed == 'true'
+    uses: ./.github/workflows/deploy.yml
+    with:
+      ref: ${{ needs.update.outputs.sha }}

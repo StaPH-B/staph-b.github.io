@@ -1,0 +1,104 @@
+/* ==========================================================================
+   Hero Section Component
+   ========================================================================== */
+
+.hero-section {
+  padding: 4rem 1.5rem;
+  text-align: center;
+  background: var(--color-bg-primary);
+}
+
+.hero-section .container {
+  background: linear-gradient(-135deg, var(--theme-primary-light) 0%, var(--theme-primary-dark) 100%);
+  color: var(--color-text-inverse);
+  padding: 4rem 2rem;
+  border-radius: 1.5rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.hero-title {
+  font-size: 4rem;
+  font-weight: 700;
+  margin: 0 0 var(--space-sm);
+  letter-spacing: -0.02em;
+}
+
+.hero-subtitle {
+  font-size: 1.75rem;
+  font-weight: 400;
+  margin: 0 0 var(--space-md);
+  opacity: 0.95;
+}
+
+.hero-description {
+  font-size: 1.25rem;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto 2.5rem;
+  opacity: 0.9;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: var(--space-sm);
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.hero-section .btn {
+  padding: 0.875rem var(--space-lg);
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  transition: all var(--transition-normal);
+  border: 2px solid transparent;
+}
+
+.hero-section .btn-primary {
+  background: var(--color-bg-primary);
+  color: var(--color-primary);
+}
+
+.hero-section .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+  text-decoration: none;
+}
+
+.hero-section .btn-secondary {
+  background: transparent;
+  color: var(--color-text-inverse);
+  border-color: var(--color-text-inverse);
+}
+
+.hero-section .btn-secondary:hover {
+  background: var(--color-bg-primary);
+  color: var(--color-primary);
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+
+.hero-section .icon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.25rem;
+  }
+  
+  .hero-description {
+    font-size: 1rem;
+  }
+}
+

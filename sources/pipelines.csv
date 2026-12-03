@@ -1,0 +1,19 @@
+url,name,description,language,ownership,keywords
+https://github.com/wslh-bio/spriggan,Spriggan,,,Wisconsin State Laboratory of Hygiene,"HAI/AR, AR, Bacterial, Genome Assembly, MLST"
+https://github.com/wslh-bio/dryad,Dryad,,,Wisconsin State Laboratory of Hygiene,"Outbreak Investigation, Bacterial Relatedness, SNP, Phylogenetic Trees, Phylogenomics, Prokaryote Relatedness, Core genome"
+https://github.com/UPHL-BioNGS/Cecret,Cecret,,,Utah Public Health Laboratory,"SARS-CoV-2, Viral, Amplicon, Consensus, Sequencing, Reference-based, Monkeypox, Wastewater"
+https://github.com/UPHL-BioNGS/Grandeur,Grandeur,,,Utah Public Health Laboratory,"Prokaryotes, Bacterial, QC, Serotyping, Illumina, Phylogenetic Analysis, Core genome, AMR"
+https://github.com/UPHL-BioNGS/walkercreek,Walkercreek,,,Utah Public Health Laboratory,"Influenza, RSV, Viral, Assembly, Clade Assignment, Nextclade, Nanopore, Illumina, Wastewater"
+https://github.com/UPHL-BioNGS/Donut_Falls,Donut Falls,,,Utah Public Health Laboratory,"Nanopore, De novo assembly, Polishing, Microbial, Long-read, Flye, Unicycler"
+https://github.com/CDCgov/phoenix,PHoeNIx,,,Centers for Disease Control and Prevention,"Bacterial, HAI, AR, AMR, QC, Assembly, MLST, Plasmids, Healthcare-associated pathogens"
+https://github.com/CDCgov/mycosnp-nf,MycoSNP,,,Centers for Disease Control and Prevention,"Fungal, WGS, SNP calling, Phylogenetic tree, Candida auris, Antifungal resistance, De novo assembly"
+https://github.com/CDCgov/irma,IRMA,,,Centers for Disease Control and Prevention,"Viral, Assembly, Influenza, RNA viruses, Adaptive assembly, Variant calling, Phasing"
+https://github.com/CDCgov/MIRA,MIRA,,,Centers for Disease Control and Prevention,"Influenza, SARS-CoV-2, RSV, Viral, GUI, Interactive dashboard, Genome curation, Quality control"
+https://github.com/jhuapl-bio/taxtriage,TaxTriage,,,Johns Hopkins University Applied Physics Laboratory,"Metagenomics, Pathogen detection, Taxonomy, Classification, Kraken2, Illumina, Nanopore, Clinical diagnostics"
+https://github.com/MDHHS-Bioinformatics/poodle,Poodle,,,Michigan Department of Health and Human Services Laboratory,
+https://github.com/MDHHS-Bioinformatics/corge,Corge,,,Michigan Department of Health and Human Services Laboratory,
+https://github.com/MDHHS-Bioinformatics/basset,Basset,,,Michigan Department of Health and Human Services Laboratory,
+https://github.com/amd-ph-core/tbvarpipe,TBVarPipe,,,Centers for Disease Control and Prevention,
+https://github.com/amd-ph-core/srst2,Short Read Sequence Typing,,,Centers for Disease Control and Prevention,
+https://github.com/bactopia/bactopia,Bactopia,,,Bactopia,
+https://github.com/wslh-bio/SPNtypeID,SPNTypeID,,,Wisconsin State Laboratory of Hygiene,
