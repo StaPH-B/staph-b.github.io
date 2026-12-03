@@ -38,7 +38,15 @@
       </div>
     </form>
 
-    <p v-if="hint" class="search-hint">{{ hint }}</p>
+    <p v-if="hint" class="search-hint">
+      {{ hint }}
+      <template v-if="showAllLink">
+        &middot;
+        <button type="button" class="search-hint-link" @click="emit('toggleAll')">
+          {{ showingAll ? 'Hide all' : 'Show all' }}
+        </button>
+      </template>
+    </p>
   </div>
 </template>
 
@@ -52,10 +60,13 @@ const props = defineProps<{
   items?: ToggleItem[]
   placeholder?: string
   hint?: string
+  showAllLink?: boolean
+  showingAll?: boolean
 }>()
 
 const emit = defineEmits<{
   search: [query: string, category: string]
+  toggleAll: []
 }>()
 
 const selectedCategory = defineModel<string>('category', {

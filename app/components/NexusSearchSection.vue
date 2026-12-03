@@ -12,7 +12,9 @@
       :items="tabs"
       :placeholder="activeTabConfig.placeholder"
       :hint="searchHint"
+      show-all-link
       @search="handleSearch"
+      @toggle-all="navigateTo({ path: '/nexus', query: { tab: activeTab, all: '1' } })"
     />
 
     <div v-if="query" class="home-nexus-results">

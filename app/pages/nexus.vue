@@ -8,10 +8,13 @@
       :items="tabs"
       :placeholder="activeTabConfig.placeholder"
       :hint="searchHint"
+      :show-all-link="!searchTerm.trim()"
+      :showing-all="showAll"
       @search="handleSearch"
+      @toggle-all="showAll = !showAll"
     />
 
-    <div v-if="searchTerm" class="results-container">
+    <div v-if="isSearching" class="results-container">
       <!-- Registry switch for container results -->
       <div v-if="activeTab === 'containers' && hasResults" class="results-toolbar">
         <span>{{ resultCount }} {{ resultCount === 1 ? 'container' : 'containers' }}</span>
@@ -205,13 +208,16 @@ const listSizes = computed<Record<TabValue, number>>(() => ({
 // ============================================================================
 
 const searchTerm = ref('')
+// "Show all" lists every item of the active tab without a search term
+const showAll = ref(false)
+const isSearching = computed(() => !!searchTerm.value.trim() || showAll.value)
 
 const matches = (fields: (string | undefined)[], query: string) =>
   fields.join(' ').toLowerCase().includes(query)
 
 const itemResults = computed<SearchResultItem[]>(() => {
   const query = searchTerm.value.trim().toLowerCase()
-  if (!query || activeTab.value === 'containers') return []
+  if (!isSearching.value || activeTab.value === 'containers') return []
   const list = activeTab.value === 'trainings' ? trainingList.value : pipelineList.value
   return list.filter(item =>
     matches([item.name, item.description, item.language, item.ownership, item.audience, item.date, ...(item.keywords || [])], query)
@@ -220,7 +226,7 @@ const itemResults = computed<SearchResultItem[]>(() => {
 
 const containerResults = computed<ContainerItem[]>(() => {
   const query = searchTerm.value.trim().toLowerCase()
-  if (!query || activeTab.value !== 'containers') return []
+  if (!isSearching.value || activeTab.value !== 'containers') return []
   const hits = containerList.filter(c => matches([c.name, c.software, c.description, c.website], query))
   // Exact or prefix name matches first
   const rank = (c: ContainerItem) => (c.name === query ? 0 : c.name.startsWith(query) ? 1 : 2)
@@ -231,21 +237,23 @@ const resultCount = computed(() =>
   activeTab.value === 'containers' ? containerResults.value.length : itemResults.value.length
 )
 const hasResults = computed(() => resultCount.value > 0)
-const showNoResults = computed(() => !!searchTerm.value.trim() && !hasResults.value)
+const showNoResults = computed(() => isSearching.value && !hasResults.value)
 
 const searchHint = computed(() => {
   if (searchTerm.value.trim()) return ''
   const n = listSizes.value[activeTab.value]
-  return `Search ${n} ${activeTabConfig.value.noun}`
+  return `${showAll.value ? 'Showing all' : 'Search'} ${n} ${activeTabConfig.value.noun}`
 })
 
 const handleSearch = (query: string, category: string) => {
+  // Typing (or clearing) the search ends "show all"; switching tabs keeps it
+  if (query !== searchTerm.value) showAll.value = false
   searchTerm.value = query
   activeTab.value = category as TabValue
 }
 
 // ============================================================================
-// URL state: /nexus?tab=<trainings|pipelines|containers>&q=<query>
+// URL state: /nexus?tab=<trainings|pipelines|containers>&q=<query>&all=1
 // Read after mount so the prerendered (query-less) HTML hydrates cleanly.
 // ============================================================================
 
@@ -254,13 +262,14 @@ const router = useRouter()
 const isTab = (value: unknown): value is TabValue => tabs.some(t => t.value === value)
 
 onMounted(() => {
-  const { tab, q } = route.query
+  const { tab, q, all } = route.query
   if (isTab(tab)) activeTab.value = tab
   if (typeof q === 'string') searchTerm.value = q
+  if (all === '1') showAll.value = true
 
   // Keep the URL in sync so searches can be shared and survive reloads
-  watch([activeTab, searchTerm], ([tab, q]) => {
-    const query = { ...route.query, tab, q: q.trim() || undefined }
+  watch([activeTab, searchTerm, showAll], ([tab, q, all]) => {
+    const query = { ...route.query, tab, q: q.trim() || undefined, all: all ? '1' : undefined }
     router.replace({ query })
   })
 })

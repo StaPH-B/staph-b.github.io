@@ -145,6 +145,20 @@
   font-size: 0.9375rem;
 }
 
+.search-hint-link {
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--color-primary, currentColor);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.search-hint-link:hover {
+  text-decoration: none;
+}
+
 /* ==========================================================================
    Responsive Styles
    ========================================================================== */
