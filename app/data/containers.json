@@ -259,8 +259,9 @@
       "description": "generating consensus long-read assemblies for bacterial genomes",
       "website": "https://github.com/rrwick/Autocycler",
       "license": "https://github.com/rrwick/Autocycler/blob/main/LICENSE",
-      "latest": "0.8.0",
+      "latest": "0.8.1",
       "versions": [
+        "0.8.1",
         "0.8.0",
         "0.7.0-tutorial",
         "0.7.0",
@@ -273,7 +274,7 @@
         "0.2.1-tutorial",
         "0.2.1"
       ],
-      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/autocycler/0.8.0"
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/autocycler/0.8.1"
     },
     {
       "name": "bakta",
