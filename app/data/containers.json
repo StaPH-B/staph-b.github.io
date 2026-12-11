@@ -4173,8 +4173,10 @@
       "description": "Classification and annotation of viral sequences based on RefSeq annotation",
       "website": "https://github.com/NLM-DIR/vadr",
       "license": "https://github.com/NLM-DIR/vadr/blob/master/LICENSE",
-      "latest": "1.7.2",
+      "latest": "1.8",
       "versions": [
+        "1.8-slim",
+        "1.8",
         "1.7.2-slim",
         "1.7.2",
         "1.7-slim",
@@ -4208,7 +4210,7 @@
         "1.1.2",
         "1.1"
       ],
-      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/vadr/1.7.2"
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/vadr/1.8"
     },
     {
       "name": "verkko",
