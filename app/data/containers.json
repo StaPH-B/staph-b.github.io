@@ -1,6 +1,6 @@
 {
   "source": "https://github.com/StaPH-B/docker-builds",
-  "count": 266,
+  "count": 267,
   "containers": [
     {
       "name": "abricate",
@@ -3886,6 +3886,18 @@
         "0.1.0.232"
       ],
       "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/spestimator/0.3.0.237"
+    },
+    {
+      "name": "sracha",
+      "software": "Sracha",
+      "description": "Fast SRA downloader and FASTQ converter, written in pure Rust.",
+      "website": "https://github.com/rnabioco/sracha-rs",
+      "license": "https://github.com/rnabioco/sracha-rs/blob/main/LICENSE",
+      "latest": "0.12.0",
+      "versions": [
+        "0.12.0"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/sracha/0.12.0"
     },
     {
       "name": "sratoolkit",
