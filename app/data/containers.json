@@ -3423,8 +3423,9 @@
       "description": "Tools (written in C using htslib) for manipulating next-generation sequencing data",
       "website": "https://github.com/samtools/samtools",
       "license": "https://github.com/samtools/samtools/blob/develop/LICENSE",
-      "latest": "1.24",
+      "latest": "1.25",
       "versions": [
+        "1.25",
         "1.24",
         "1.23.1",
         "1.23",
@@ -3447,7 +3448,7 @@
         "1.10",
         "1.9"
       ],
-      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/samtools/1.24"
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/samtools/1.25"
     },
     {
       "name": "seqfu",
