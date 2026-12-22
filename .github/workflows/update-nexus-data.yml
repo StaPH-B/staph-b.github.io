@@ -32,19 +32,19 @@ jobs:
       sha: ${{ steps.commit.outputs.sha }}
     steps:
       - name: Checkout site
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Checkout StaPH-B/docker-builds
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: StaPH-B/docker-builds
           path: .docker-builds
           sparse-checkout: build-files
 
       - name: Setup Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: 20
+          node-version: 24
 
       - name: Update containers list
         run: node scripts/update-containers.mjs .docker-builds
