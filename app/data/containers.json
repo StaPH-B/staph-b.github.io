@@ -2445,8 +2445,9 @@
       "description": "Downloads biological sequence data from NCBI",
       "website": "https://github.com/ncbi/datasets",
       "license": "https://github.com/ncbi/datasets/blob/master/pkgs/ncbi-datasets-cli/LICENSE.md",
-      "latest": "18.39.0",
+      "latest": "18.43.0",
       "versions": [
+        "18.43.0",
         "18.39.0",
         "18.37.0",
         "18.36.0",
@@ -2487,7 +2488,7 @@
         "13.35.0",
         "13.31.0"
       ],
-      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/ncbi-datasets/18.39.0"
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/ncbi-datasets/18.43.0"
     },
     {
       "name": "ncbi-table2asn",
@@ -2536,11 +2537,12 @@
       "description": "Repeat-aware polishing tool for genomes assembled using HiFi long reads",
       "website": "https://github.com/Nextomics/NextPolish2",
       "license": "https://github.com/Nextomics/NextPolish2/blob/main/LICENSE",
-      "latest": "0.2.2",
+      "latest": "0.2.3",
       "versions": [
+        "0.2.3",
         "0.2.2"
       ],
-      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/nextpolish2/0.2.2"
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/nextpolish2/0.2.3"
     },
     {
       "name": "ngmaster",
@@ -2590,8 +2592,9 @@
       "description": "An updated pipeline for pangenome investigation",
       "website": "https://github.com/gtonkinhill/panaroo",
       "license": "https://github.com/gtonkinhill/panaroo/blob/master/LICENSE",
-      "latest": "1.8.0",
+      "latest": "1.8.1",
       "versions": [
+        "1.8.1",
         "1.8.0",
         "1.7.0",
         "1.6.0",
@@ -2601,7 +2604,7 @@
         "1.3.4",
         "1.2.10"
       ],
-      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/panaroo/1.8.0"
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/panaroo/1.8.1"
     },
     {
       "name": "pandas",
@@ -2609,8 +2612,9 @@
       "description": "data analysis and manipulation tool for python",
       "website": "https://github.com/pandas-dev/pandas",
       "license": "https://github.com/pandas-dev/pandas?tab=BSD-3-Clause-1-ov-file#readme",
-      "latest": "3.1.0",
+      "latest": "3.1.2",
       "versions": [
+        "3.1.2",
         "3.1.0",
         "3.0.5",
         "3.0.3",
@@ -2622,7 +2626,7 @@
         "2.3.0",
         "2.2.3"
       ],
-      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/pandas/3.1.0"
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/pandas/3.1.2"
     },
     {
       "name": "pango_aliasor",
@@ -2947,15 +2951,16 @@
       "description": "Poliovirus Investigation Resource Automating Nanopore Haplotype Analysis",
       "website": "https://github.com/polio-nanopore/piranha",
       "license": "GNU General Public License v3.0",
-      "latest": "1.6.4",
+      "latest": "1.6.6",
       "versions": [
+        "1.6.6",
         "1.6.4",
         "1.6.2",
         "1.5.3",
         "1.4.2",
         "1.0.4"
       ],
-      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/piranha/1.6.4"
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/piranha/1.6.6"
     },
     {
       "name": "plasmidfinder",
@@ -3365,15 +3370,16 @@
       "description": "RAxML-NG is a phylogenetic tree inference tool which uses maximum-likelihood (ML) optimality criterion",
       "website": "https://github.com/amkozlov/raxml-ng",
       "license": "https://github.com/amkozlov/raxml-ng/blob/master/LICENSE.txt",
-      "latest": "2.0.3",
+      "latest": "2.0.4",
       "versions": [
+        "2.0.4",
         "2.0.3",
         "2.0.2",
         "2.0.1",
         "2.0.0",
         "1.2.2"
       ],
-      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/raxml-ng/2.0.3"
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/raxml-ng/2.0.4"
     },
     {
       "name": "rdp",
@@ -3518,15 +3524,16 @@
       "description": "Python program that automates the process of generating submission files and batch uploading to NCBI archives and GISAID databases",
       "website": "https://github.com/CDCgov/seqsender",
       "license": "https://github.com/CDCgov/seqsender/blob/master/LICENSE",
-      "latest": "1.3.93",
+      "latest": "1.5.3",
       "versions": [
+        "1.5.3",
         "1.3.93",
         "1.3.9",
         "1.3.6",
         "1.3.4",
         "1.3.3"
       ],
-      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/seqsender/1.3.93"
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/seqsender/1.5.3"
     },
     {
       "name": "seqsero",
@@ -3899,8 +3906,9 @@
       "description": "Uses 16S to identify a range of possible species.",
       "website": "https://github.com/erinyoung/Spestimator",
       "license": "https://github.com/erinyoung/Spestimator/blob/main/LICENSE",
-      "latest": "0.3.0.237",
+      "latest": "0.3.0.238",
       "versions": [
+        "0.3.0.238",
         "0.3.0.237",
         "0.3.0.236",
         "0.3.0.235",
@@ -3908,7 +3916,7 @@
         "0.3.0.233",
         "0.1.0.232"
       ],
-      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/spestimator/0.3.0.237"
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/spestimator/0.3.0.238"
     },
     {
       "name": "sracha",
@@ -3958,13 +3966,14 @@
       "description": "A genome-based tool for Surveillance through Comprehensive Analysis and staNdardized reporting of Staphylococcus aureus.",
       "website": "https://github.com/riccabolla/StaphSCAN",
       "license": "https://github.com/riccabolla/StaphSCAN/blob/main/LICENSE",
-      "latest": "0.4.1",
+      "latest": "0.5.0",
       "versions": [
+        "0.5.0",
         "0.4.1",
         "0.4.0",
         "0.3.1"
       ],
-      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/staphscan/0.4.1"
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/staphscan/0.5.0"
     },
     {
       "name": "staramr",
@@ -4009,8 +4018,9 @@
       "description": "sylph is a program that can perform ultrafast (1) ANI querying or (2) metagenomic profiling for metagenomic shotgun samples.",
       "website": "https://github.com/bluenote-1577/sylph",
       "license": "https://github.com/bluenote-1577/sylph/blob/main/LICENSE",
-      "latest": "1.0.0",
+      "latest": "1.1.0",
       "versions": [
+        "1.1.0",
         "1.0.0",
         "0.9.0",
         "0.8.1",
@@ -4020,7 +4030,7 @@
         "0.5.1",
         "0.4.1"
       ],
-      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/sylph/1.0.0"
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/sylph/1.1.0"
     },
     {
       "name": "tbprofiler",
