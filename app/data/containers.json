@@ -4038,8 +4038,9 @@
       "description": "The pipeline aligns reads to the H37Rv reference using bowtie2, BWA or minimap2 and then calls variants using bcftools. These variants are then compared to a drug-resistance database.",
       "website": "https://github.com/jodyphelan/TBProfiler/",
       "license": "https://github.com/jodyphelan/TBProfiler/blob/master/LICENSE",
-      "latest": "6.7.0",
+      "latest": "7.0.1",
       "versions": [
+        "7.0.1",
         "6.7.0",
         "6.6.6",
         "6.6.5",
@@ -4055,7 +4056,7 @@
         "4.4.0",
         "4.3.0"
       ],
-      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/tbprofiler/6.7.0"
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/tbprofiler/7.0.1"
     },
     {
       "name": "tgsfilter",
@@ -4103,13 +4104,14 @@
       "description": "QC analyses of Oxford Nanopore runs",
       "website": "https://github.com/GenomiqueENS/toulligQC",
       "license": "https://github.com/GenomiqueENS/toulligQC/blob/master/LICENSE.txt",
-      "latest": "2.9.1",
+      "latest": "2.9.2",
       "versions": [
+        "2.9.2",
         "2.9.1",
         "2.8.4",
         "2.7.1"
       ],
-      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/toulligqc/2.9.1"
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/toulligqc/2.9.2"
     },
     {
       "name": "transcluster",
@@ -4155,14 +4157,15 @@
       "description": "Trimmomatic: A flexible read trimming tool for Illumina NGS data",
       "website": "https://github.com/usadellab/Trimmomatic",
       "license": "https://github.com/usadellab/Trimmomatic/blob/main/distSrc/LICENSE",
-      "latest": "0.41",
+      "latest": "0.42",
       "versions": [
+        "0.42",
         "0.41",
         "0.40",
         "0.39",
         "0.38"
       ],
-      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/trimmomatic/0.41"
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/trimmomatic/0.42"
     },
     {
       "name": "trycycler",
