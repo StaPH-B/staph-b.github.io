@@ -1,6 +1,6 @@
 {
   "source": "https://github.com/StaPH-B/docker-builds",
-  "count": 267,
+  "count": 268,
   "containers": [
     {
       "name": "abricate",
@@ -1447,6 +1447,18 @@
       "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/heatcluster/1.3.0"
     },
     {
+      "name": "hepatypist",
+      "software": "Hepatypist",
+      "description": "Python package for subgenotyping and phylogenetic placement of Hepatitis A Virus.",
+      "website": "https://github.com/MASPHL-Bioinformatics/Hepatypist",
+      "license": "https://github.com/MASPHL-Bioinformatics/Hepatypist/blob/main/LICENSE",
+      "latest": "1.0.1",
+      "versions": [
+        "1.0.1"
+      ],
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/hepatypist/1.0.1"
+    },
+    {
       "name": "hicexplorer",
       "software": "HiCExplorer",
       "description": "A powerful and easy to use set of tools to process, normalize and visualize Hi-C data",
@@ -1715,8 +1727,9 @@
       "description": "Report information about surface polysaccharide loci for Klebsiella pneumoniae species complex and Acinetobacter baumannii genome assemblies",
       "website": "https://github.com/klebgenomics/Kaptive/",
       "license": "https://github.com/klebgenomics/Kaptive/blob/master/LICENSE",
-      "latest": "3.3.2",
+      "latest": "3.4.0",
       "versions": [
+        "3.4.0",
         "3.3.2",
         "3.2.1",
         "3.2.0",
@@ -1727,7 +1740,7 @@
         "2.0.3",
         "2.0.0"
       ],
-      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/kaptive/3.3.2"
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/kaptive/3.4.0"
     },
     {
       "name": "kleborate",
@@ -1756,8 +1769,9 @@
       "description": "K-mer alignment of raw reads against a database",
       "website": "https://bitbucket.org/genomicepidemiology/kma/src/master/",
       "license": "https://bitbucket.org/genomicepidemiology/kma/src/master/",
-      "latest": "1.6.4",
+      "latest": "1.7.2",
       "versions": [
+        "1.7.2",
         "1.6.4",
         "1.5.2",
         "1.4.17",
@@ -1765,7 +1779,7 @@
         "1.4.10",
         "1.2.21"
       ],
-      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/kma/1.6.4"
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/kma/1.7.2"
     },
     {
       "name": "kraken",
@@ -2045,6 +2059,7 @@
       "license": "https://github.com/marbl/Mash/blob/master/LICENSE.txt",
       "latest": "2.3",
       "versions": [
+        "2.3-RefSeqProkv238",
         "2.3-RefSeqProkv237",
         "2.3-RefSeqProkv236",
         "2.3-RefSeqProkv235",
@@ -3399,14 +3414,15 @@
       "description": "Identifies acquired resistance genes and point mutations in total or partial sequenced isolates of bacteria.",
       "website": "https://bitbucket.org/genomicepidemiology/resfinder/src/master/",
       "license": "https://bitbucket.org/genomicepidemiology/resfinder/src/master/README.md",
-      "latest": "4.7.2",
+      "latest": "4.7.3",
       "versions": [
+        "4.7.3",
         "4.7.2",
         "4.6.0",
         "4.5.0",
         "4.1.11"
       ],
-      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/resfinder/4.7.2"
+      "dockerfile": "https://github.com/StaPH-B/docker-builds/tree/master/build-files/resfinder/4.7.3"
     },
     {
       "name": "roary",
